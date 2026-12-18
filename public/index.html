@@ -1,0 +1,2654 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khảo sát Nhu cầu Hướng nghiệp THPT – Trường PTDTNT THPT Đăk Glei (Khối 10 – 11 – 12)</title>
+  <!-- Google Font: Be Vietnam Pro -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            cream: '#F8F8F6',
+            navy: '#1B2A4A',
+            'navy-light': '#2B3F6B',
+            g10: '#2563EB',
+            g11: '#0D9488',
+            g12: '#B45309',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #F7F8FC;
+      background-image:
+        radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.09) 0px, transparent 48%),
+        radial-gradient(at 100% 0%, rgba(14, 165, 233, 0.09) 0px, transparent 45%),
+        radial-gradient(at 50% 100%, rgba(168, 85, 247, 0.07) 0px, transparent 50%);
+      background-attachment: fixed;
+      color: #1E293B;
+      font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+    }
+    .soft-card {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(226, 232, 240, 0.85);
+      box-shadow: 0 10px 30px -16px rgba(30, 41, 59, 0.08), 0 2px 6px -2px rgba(30, 41, 59, 0.03);
+      transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .card-lift:hover {
+      transform: translateY(-4px) scale(1.006);
+      box-shadow: 0 20px 36px -16px rgba(79, 70, 229, 0.16), 0 6px 14px -6px rgba(15, 23, 42, 0.05);
+    }
+    .card-lift:active {
+      transform: translateY(-1px) scale(0.99);
+    }
+
+    /* Ambient drifting background blobs */
+    @keyframes floatBlobA {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      33% { transform: translate(28px, -22px) scale(1.08); }
+      66% { transform: translate(-18px, 18px) scale(0.95); }
+    }
+    @keyframes floatBlobB {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      40% { transform: translate(-30px, 24px) scale(1.1); }
+      75% { transform: translate(20px, -16px) scale(0.94); }
+    }
+    .ambient-orb-1 { animation: floatBlobA 16s ease-in-out infinite; }
+    .ambient-orb-2 { animation: floatBlobB 20s ease-in-out infinite; }
+    .ambient-orb-3 { animation: floatBlobA 24s ease-in-out infinite reverse; }
+
+    /* Hero animated gradient & gentle float */
+    @keyframes heroFlow {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+    .hero-animated {
+      background-size: 200% 200%;
+      animation: heroFlow 10s ease infinite;
+    }
+    @keyframes gentleBob {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-5px) rotate(3deg); }
+    }
+    .float-bob {
+      display: inline-block;
+      animation: gentleBob 3.2s ease-in-out infinite;
+    }
+
+    /* Entrance & micro-interaction animations */
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(16px) scale(0.985); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .animate-fade-up {
+      animation: fadeSlideUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    @keyframes popBounce {
+      0% { transform: scale(0.72); }
+      60% { transform: scale(1.14); }
+      100% { transform: scale(1); }
+    }
+    .pop-bounce {
+      animation: popBounce 0.32s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+    }
+    @keyframes optionRipple {
+      0% { transform: scale(0.985); }
+      55% { transform: scale(1.012); }
+      100% { transform: scale(1); }
+    }
+    .opt-selected-anim {
+      animation: optionRipple 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .sq-opt {
+      transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .sq-opt:hover {
+      transform: translateX(4px);
+    }
+    .sq-opt:active {
+      transform: scale(0.99);
+    }
+
+    /* Primary CTA shimmer sweep */
+    .btn-shimmer {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-shimmer::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.32), transparent);
+      transform: skewX(-22deg);
+      animation: shimmerSweep 3.4s ease-in-out infinite;
+    }
+    @keyframes shimmerSweep {
+      0%, 58% { left: -120%; }
+      100% { left: 150%; }
+    }
+
+    /* Animated progress bar sheen */
+    .progress-sheen {
+      position: relative;
+      overflow: hidden;
+    }
+    .progress-sheen::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+      transform: translateX(-100%);
+      animation: progressGlide 2.2s linear infinite;
+    }
+    @keyframes progressGlide {
+      100% { transform: translateX(100%); }
+    }
+
+    /* Smooth accordion reveal */
+    .accordion-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      transition: grid-template-rows 0.34s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+    }
+    .accordion-content.is-open {
+      grid-template-rows: 1fr;
+      opacity: 1;
+    }
+    .accordion-content > div {
+      overflow: hidden;
+    }
+    .career-detail-arrow {
+      display: inline-block;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .career-detail-arrow.rotated {
+      transform: rotate(180deg);
+    }
+
+    /* Icon hover wiggle */
+    .group-icon-wiggle {
+      transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .card-lift:hover .group-icon-wiggle,
+    .interest-chip:hover .group-icon-wiggle {
+      transform: scale(1.16) rotate(-6deg);
+    }
+
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    /* Print styles for personal career report */
+    @media print {
+      header, .no-print { display: none !important; }
+      body { background: #FFFFFF !important; }
+      .print-break-avoid { break-inside: avoid; }
+      .accordion-content { display: block !important; opacity: 1 !important; }
+      .career-detail-btn { display: none !important; }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-indigo-100 selection:text-navy relative">
+  <!-- Decorative Floating Ambient Orbs -->
+  <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden no-print" aria-hidden="true">
+    <div class="ambient-orb-1 absolute -top-24 -left-24 w-80 h-80 rounded-full bg-indigo-400/15 blur-3xl"></div>
+    <div class="ambient-orb-2 absolute top-1/3 -right-24 w-96 h-96 rounded-full bg-sky-400/15 blur-3xl"></div>
+    <div class="ambient-orb-3 absolute -bottom-24 left-1/3 w-80 h-80 rounded-full bg-violet-400/15 blur-3xl"></div>
+  </div>
+
+  <!-- ==================== STICKY TOP NAVIGATION ==================== -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur-xl border-b border-slate-200/75 shadow-xs">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between py-3.5 gap-3">
+        <!-- Brand -->
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 via-indigo-600 to-violet-600 text-white flex items-center justify-center shrink-0 shadow-md shadow-indigo-500/25">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+            </svg>
+          </div>
+          <div>
+            <h1 class="text-[15px] sm:text-base font-bold text-navy tracking-tight leading-tight">Hướng nghiệp PTDTNT THPT Đăk Glei</h1>
+            <p class="text-[11.5px] text-slate-500 font-normal">Khảo sát nhu cầu hướng nghiệp Khối 10 – 11 – 12 · Dự án SV_STARTUP IX</p>
+          </div>
+        </div>
+
+        <!-- Clean 2-Tab Pill Navigation -->
+        <nav class="inline-flex items-center gap-1 p-1 rounded-xl bg-slate-100/80 border border-slate-200/60 self-start sm:self-auto" aria-label="Điều hướng">
+          <button type="button" data-tab="survey" class="nav-tab shrink-0 px-4 py-1.5 rounded-lg text-xs sm:text-[13px] font-medium transition-all">
+            Khảo sát
+          </button>
+          <button type="button" data-tab="analysis" class="nav-tab shrink-0 px-4 py-1.5 rounded-lg text-xs sm:text-[13px] font-medium transition-all flex items-center gap-1.5">
+            <span>Kết quả phiếu nộp</span>
+            <span id="resultReadyDot" class="hidden w-2 h-2 rounded-full bg-emerald-500" title="Đã có kết quả của bạn"></span>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+
+    <!-- ==================== TAB 1: LÀM KHẢO SÁT ==================== -->
+    <section id="tab-survey" class="tab-panel max-w-3xl mx-auto space-y-8 animate-fade-up">
+      <!-- Vibrant Hero Banner -->
+      <div id="surveyHeroCard" class="hero-animated relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-indigo-950 to-blue-900 text-white p-7 sm:p-9 shadow-lg shadow-indigo-950/15">
+        <div class="ambient-orb-1 pointer-events-none absolute -top-16 -right-12 w-56 h-56 rounded-full bg-blue-400/25 blur-3xl"></div>
+        <div class="ambient-orb-2 pointer-events-none absolute -bottom-16 left-8 w-44 h-44 rounded-full bg-violet-400/25 blur-3xl"></div>
+        <div class="relative z-10 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-white/10 text-blue-100 border border-white/15 backdrop-blur-sm">
+              <span class="float-bob">✨</span><span id="heroBadgeText">Dự án SV_STARTUP lần thứ IX · Trường PTDTNT THPT Đăk Glei</span>
+            </span>
+            <span id="surveyGradePill" class="text-xs font-bold px-3.5 py-1 rounded-full bg-blue-500/25 text-blue-100 border border-blue-300/35 transition-all">
+              Khối 10 · 11 câu
+            </span>
+          </div>
+          <div>
+            <h2 id="heroTitleText" class="text-2xl sm:text-[28px] font-bold tracking-tight leading-snug">Khảo sát nhu cầu hướng nghiệp &amp; chọn ngành học</h2>
+            <p id="heroSubtitleText" class="text-xs sm:text-[15px] text-blue-100/85 mt-2 leading-relaxed max-w-2xl">Phục vụ nghiên cứu thực trạng và cải tiến nền tảng Web hướng nghiệp miễn phí dành riêng cho học sinh nội trú Trường PTDTNT THPT Đăk Glei.</p>
+          </div>
+          <div class="flex flex-wrap gap-2.5 pt-1">
+            <span id="heroTimePill" class="text-xs font-medium px-3 py-1 rounded-full bg-white/10 text-white/90">⏱ Khoảng 4 phút</span>
+            <span class="text-xs font-medium px-3 py-1 rounded-full bg-white/10 text-white/90">🔒 100% Ẩn danh</span>
+            <span class="text-xs font-medium px-3 py-1 rounded-full bg-white/10 text-white/90">📊 Đồng bộ trực tiếp hệ thống quản trị</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Survey Temporarily Closed State -->
+      <div id="surveyClosedNotice" class="hidden soft-card rounded-3xl p-10 text-center space-y-3">
+        <div class="w-14 h-14 rounded-2xl bg-amber-50 text-amber-600 text-2xl flex items-center justify-center mx-auto">⏸️</div>
+        <h3 class="text-lg font-bold text-navy">Khảo sát hiện đang tạm đóng</h3>
+        <p id="surveyClosedMessage" class="text-sm text-slate-500 max-w-md mx-auto leading-relaxed">Khảo sát hiện đang tạm đóng. Vui lòng quay lại sau hoặc liên hệ giáo viên hướng dẫn.</p>
+      </div>
+
+      <div id="surveyActiveArea" class="space-y-8">
+        <!-- Step 1: Grade Selector Cards -->
+        <div class="soft-card rounded-3xl p-6 sm:p-7">
+          <div class="flex items-center gap-2.5 mb-5">
+            <span class="w-7 h-7 rounded-xl bg-indigo-100 text-indigo-700 text-xs font-bold flex items-center justify-center">1</span>
+            <span class="text-xs font-bold text-slate-600 uppercase tracking-wider">Chọn phiếu khảo sát theo khối lớp của bạn</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4" id="gradeSelectorGrid">
+            <button type="button" data-grade="10" class="grade-card card-lift text-left p-5 rounded-2xl border transition-all">
+              <div class="flex items-center justify-between mb-3">
+                <div class="flex items-center gap-2">
+                  <span class="group-icon-wiggle w-9 h-9 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center text-lg">🧭</span>
+                  <span id="gradeCardCount10" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-blue-50 text-g10">Khối 10 · 11 câu</span>
+                </div>
+                <span class="grade-check w-5 h-5 rounded-full bg-g10 text-white text-[11px] font-bold flex items-center justify-center">✓</span>
+              </div>
+              <div class="font-bold text-slate-800 text-[15px]">Chủ động khám phá bản thân</div>
+              <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">Tổ hợp môn và hình thành thói quen hướng nghiệp sớm.</p>
+            </button>
+
+            <button type="button" data-grade="11" class="grade-card card-lift text-left p-5 rounded-2xl border transition-all">
+              <div class="flex items-center justify-between mb-3">
+                <div class="flex items-center gap-2">
+                  <span class="group-icon-wiggle w-9 h-9 rounded-xl bg-teal-100 text-teal-600 flex items-center justify-center text-lg">🎯</span>
+                  <span id="gradeCardCount11" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-teal-50 text-g11">Khối 11 · 11 câu</span>
+                </div>
+                <span class="grade-check w-5 h-5 rounded-full bg-g11 text-white text-[11px] font-bold hidden items-center justify-center">✓</span>
+              </div>
+              <div class="font-bold text-slate-800 text-[15px]">Tìm hiểu &amp; kiểm chứng nghề</div>
+              <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">Thực tế ngành nghề, mở rộng lộ trình và kết nối học hỏi.</p>
+            </button>
+
+            <button type="button" data-grade="12" class="grade-card card-lift text-left p-5 rounded-2xl border transition-all">
+              <div class="flex items-center justify-between mb-3">
+                <div class="flex items-center gap-2">
+                  <span class="group-icon-wiggle w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-lg">🚀</span>
+                  <span id="gradeCardCount12" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800">Khối 12 · 14 câu</span>
+                </div>
+                <span class="grade-check w-5 h-5 rounded-full bg-amber-700 text-white text-[11px] font-bold hidden items-center justify-center">✓</span>
+              </div>
+              <div class="font-bold text-slate-800 text-[15px]">Tính toán &amp; ra quyết định</div>
+              <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">Kiểm chứng, bài toán tài chính – chính sách DTTS &amp; chốt nguyện vọng.</p>
+            </button>
+          </div>
+        </div>
+
+        <!-- Grade Opening Welcome Banner (Lời mở đầu từ file Word / đồng bộ từ /admin) -->
+        <div id="gradeIntroCard" class="rounded-3xl border-l-4 border-blue-600 bg-blue-50/75 px-6 py-5 shadow-xs transition-all">
+          <div class="flex items-center gap-2 mb-1.5">
+            <span id="gradeIntroTitle" class="text-xs font-extrabold uppercase tracking-wider text-blue-800">Phần I: Phiếu khảo sát dành cho học sinh Khối 10 (11 câu)</span>
+          </div>
+          <p id="gradeIntroText" class="text-sm text-slate-700 leading-relaxed italic"></p>
+        </div>
+
+        <!-- Sticky Progress Strip -->
+        <div class="sticky top-[70px] z-30 bg-white/92 backdrop-blur-xl border border-indigo-100 rounded-2xl px-5 py-3.5 shadow-md shadow-indigo-950/5 flex items-center gap-4">
+          <span id="progressLabel" class="text-xs font-bold text-navy whitespace-nowrap">Tiến độ Khối 10</span>
+          <div class="flex-1 h-2.5 bg-slate-100 rounded-full overflow-hidden">
+            <div id="surveyProgressBar" class="progress-sheen h-full bg-gradient-to-r from-blue-500 to-indigo-600 rounded-full transition-all duration-500 ease-out" style="width: 0%"></div>
+          </div>
+          <span id="progressCheer" class="hidden sm:inline text-xs font-semibold text-indigo-600 whitespace-nowrap transition-all">Cứ chọn thoải mái nhé ✨</span>
+          <span id="surveyProgressText" class="text-xs font-bold px-2.5 py-1 rounded-full bg-slate-100 text-navy whitespace-nowrap transition-all">0 / 10</span>
+        </div>
+
+        <!-- Survey Form -->
+        <form id="surveyForm" class="space-y-8" novalidate>
+          <!-- Section 2: General Info (100% Anonymous per Word Doc) -->
+          <div class="soft-card rounded-3xl p-6 sm:p-8 space-y-6">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <span class="w-7 h-7 rounded-xl bg-sky-100 text-sky-700 text-xs font-bold flex items-center justify-center shrink-0">2</span>
+                <div>
+                  <div class="text-[11px] font-bold text-sky-600 uppercase tracking-wider">Thông tin chung (Ẩn danh)</div>
+                  <h3 class="text-base font-bold text-navy">Không thu thập họ tên hay dữ liệu định danh cá nhân</h3>
+                </div>
+              </div>
+              <span id="targetAudiencePill" class="text-xs font-bold px-3 py-1 rounded-full bg-blue-50 text-blue-700 border border-blue-200/70">
+                Đối tượng: Học sinh Khối 10
+              </span>
+            </div>
+
+            <!-- Gender Radio Pills (Exact Word Doc options) -->
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-2.5">Giới tính <span class="text-rose-500">*</span></label>
+              <div id="genderRadioGroup" class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                <label class="gender-opt flex items-center gap-2.5 px-4 py-3 rounded-xl border border-slate-200 bg-white hover:border-indigo-300 hover:bg-indigo-50/30 cursor-pointer transition-all select-none">
+                  <input type="radio" name="gender" value="Nam" class="accent-indigo-600 w-4 h-4 shrink-0" />
+                  <span class="text-sm font-medium text-slate-700">Nam</span>
+                </label>
+                <label class="gender-opt flex items-center gap-2.5 px-4 py-3 rounded-xl border border-slate-200 bg-white hover:border-indigo-300 hover:bg-indigo-50/30 cursor-pointer transition-all select-none">
+                  <input type="radio" name="gender" value="Nữ" class="accent-indigo-600 w-4 h-4 shrink-0" />
+                  <span class="text-sm font-medium text-slate-700">Nữ</span>
+                </label>
+                <label class="gender-opt flex items-center gap-2.5 px-4 py-3 rounded-xl border border-slate-200 bg-white hover:border-indigo-300 hover:bg-indigo-50/30 cursor-pointer transition-all select-none">
+                  <input type="radio" name="gender" value="Khác / Không muốn nêu cụ thể" class="accent-indigo-600 w-4 h-4 shrink-0" />
+                  <span class="text-sm font-medium text-slate-700">Khác / Không muốn nêu cụ thể</span>
+                </label>
+              </div>
+              <p id="genderErr" class="hidden text-xs font-semibold text-rose-600 mt-2">Bạn chọn giúp mình 1 mục giới tính (có thể chọn "Khác / Không muốn nêu cụ thể") nhé.</p>
+            </div>
+
+          </div>
+
+          <!-- Section 3: Grade-specific Questions (11 / 11 / 14) -->
+          <div class="space-y-5">
+            <div class="flex items-center gap-3 px-1">
+              <span class="w-7 h-7 rounded-xl bg-violet-100 text-violet-700 text-xs font-bold flex items-center justify-center shrink-0">3</span>
+              <div>
+                <div id="questionsSectionMeta" class="text-[11px] font-bold text-violet-600 uppercase tracking-wider">11 câu hỏi khảo sát Khối 10</div>
+                <h3 class="text-base font-bold text-navy">Chia sẻ trung thực theo cảm nhận thực tế của bạn</h3>
+              </div>
+            </div>
+            <div id="questionsContainer" class="space-y-5">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Submit Actions -->
+          <div class="soft-card rounded-3xl p-6 sm:p-7">
+            <div class="flex flex-col-reverse sm:flex-row sm:items-center justify-between gap-3">
+              <button type="button" id="resetSurveyBtn" class="px-4 py-2.5 rounded-xl border border-slate-200 text-slate-600 text-sm font-medium hover:bg-slate-50 transition-colors">
+                Làm mới biểu mẫu
+              </button>
+              <button type="submit" class="btn-shimmer px-6 py-3.5 rounded-xl bg-gradient-to-r from-blue-600 via-indigo-600 to-violet-600 text-white text-sm font-bold hover:brightness-110 hover:-translate-y-0.5 active:scale-[0.98] transition-all shadow-lg shadow-indigo-500/30">
+                ✅ Gửi phiếu khảo sát →
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: PHÂN TÍCH & GỢI Ý CÁ NHÂN ==================== -->
+    <section id="tab-analysis" class="tab-panel hidden space-y-7 animate-fade-up">
+      <!-- Empty State -->
+      <div id="analysisEmptyState" class="soft-card rounded-3xl p-12 text-center space-y-4">
+        <div class="w-14 h-14 rounded-2xl bg-indigo-50 text-indigo-600 text-2xl flex items-center justify-center mx-auto">🧭</div>
+        <h3 class="text-lg font-bold text-navy">Bạn chưa làm phiếu khảo sát</h3>
+        <p class="text-sm text-slate-500 max-w-md mx-auto leading-relaxed">Hoàn thành phiếu khảo sát ẩn danh theo đúng khối lớp (10, 11 hoặc 12). Kết quả khảo sát của bạn sẽ được ghi nhận và cập nhật trực tiếp về hệ thống quản trị của nhà trường.</p>
+        <button type="button" id="goToSurveyBtn" class="mt-2 px-6 py-3 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 text-white text-sm font-bold hover:brightness-110 transition-all shadow-md shadow-indigo-500/25">
+          Bắt đầu khảo sát ngay →
+        </button>
+      </div>
+
+      <!-- Analysis Report Content -->
+      <div id="analysisContent" class="hidden space-y-7">
+        <!-- Quick Action Bar -->
+        <div class="soft-card rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3 no-print">
+          <div class="text-xs sm:text-sm font-semibold text-navy">✅ Đã ghi nhận phiếu khảo sát (Ẩn danh) &amp; gửi về hệ thống quản trị</div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" id="retakeSurveyBtn" class="px-3.5 py-2 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs font-semibold hover:bg-slate-50 transition-colors">
+              Làm lại khảo sát
+            </button>
+            <button type="button" id="printReportBtn" class="px-3.5 py-2 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs font-semibold hover:bg-slate-50 transition-colors">
+              In / Lưu PDF
+            </button>
+            <button type="button" id="exportSingleCsvBtn" class="px-3.5 py-2 rounded-xl bg-navy text-white text-xs font-semibold hover:bg-navy-light transition-colors">
+              Tải kết quả CSV
+            </button>
+          </div>
+        </div>
+
+        <!-- Student Summary Hero Card -->
+        <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-white via-indigo-50/40 to-sky-50/50 border border-indigo-100/90 p-6 sm:p-8 shadow-md shadow-indigo-950/5 print-break-avoid">
+          <div class="pointer-events-none absolute -top-16 -right-16 w-48 h-48 rounded-full bg-indigo-200/30 blur-3xl"></div>
+          <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div class="space-y-3">
+              <div class="flex flex-wrap items-center gap-2">
+                <span id="repGradeBadge" class="text-xs font-bold px-3 py-1 rounded-full bg-blue-50 text-g10">Khối 10</span>
+                <span id="repTierBadge" class="text-xs font-bold px-3 py-1 rounded-full bg-emerald-50 text-emerald-700">Chủ động tốt</span>
+                <span id="repTimestamp" class="text-xs text-slate-400"></span>
+              </div>
+              <h2 id="repStudentHeader" class="text-2xl sm:text-[26px] font-bold text-navy tracking-tight">Học sinh Khối 10 (Ẩn danh)</h2>
+              <div id="repInterestsList" class="flex flex-wrap gap-2"></div>
+            </div>
+
+            <div class="shrink-0 bg-white/90 backdrop-blur-sm rounded-2xl p-4 sm:p-5 border border-indigo-100 shadow-xs md:w-[310px] flex items-center gap-4">
+              <div class="relative w-[84px] h-[84px] shrink-0 flex items-center justify-center">
+                <svg class="w-full h-full -rotate-90" viewBox="0 0 84 84">
+                  <circle cx="42" cy="42" r="34" fill="none" stroke="#E2E8F0" stroke-width="7"></circle>
+                  <circle id="repScoreRing" cx="42" cy="42" r="34" fill="none" stroke="#10B981" stroke-width="7" stroke-linecap="round" stroke-dasharray="213.63" stroke-dashoffset="213.63" style="transition: stroke-dashoffset 0.7s ease, stroke 0.3s ease;"></circle>
+                </svg>
+                <div class="absolute inset-0 flex flex-col items-center justify-center">
+                  <span id="repOverallScore" class="text-lg font-extrabold text-navy leading-none">0%</span>
+                  <span class="text-[9px] font-semibold text-slate-400 uppercase mt-0.5">Chủ động</span>
+                </div>
+              </div>
+              <div class="min-w-0">
+                <div class="text-xs font-bold text-navy">Mức độ chủ động</div>
+                <p id="repTierSummary" class="text-[11.5px] text-slate-600 mt-1 leading-relaxed"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alerts & 3-Step Roadmap -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div class="soft-card rounded-3xl p-6 print-break-avoid">
+            <div class="flex items-center gap-2.5 mb-4">
+              <span class="w-8 h-8 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-base shrink-0">⚡</span>
+              <div>
+                <h3 class="text-sm sm:text-[15px] font-bold text-navy">Điều cần lưu ý ngay</h3>
+                <p class="text-xs text-slate-400 mt-0.5">Nhận diện các rào cản và điểm cần chú ý từ phiếu khảo sát</p>
+              </div>
+            </div>
+            <div id="repAlertsContainer" class="space-y-3"></div>
+          </div>
+
+          <div class="soft-card rounded-3xl p-6 print-break-avoid">
+            <div class="flex items-center gap-2.5 mb-4">
+              <span class="w-8 h-8 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center text-base shrink-0">🗺️</span>
+              <div>
+                <h3 id="repRoadmapTitle" class="text-sm sm:text-[15px] font-bold text-navy">3 bước nên làm tiếp theo</h3>
+                <p class="text-xs text-slate-400 mt-0.5">Tích chọn từng việc khi bạn đã sẵn sàng thực hiện</p>
+              </div>
+            </div>
+            <div id="repRoadmapContainer" class="space-y-2.5"></div>
+          </div>
+        </div>
+
+        <!-- Collapsible Review of All Answers -->
+        <div class="soft-card rounded-2xl overflow-hidden print-break-avoid">
+          <button type="button" id="toggleAnswersBtn" class="w-full px-6 py-4 flex items-center justify-between text-left hover:bg-slate-50/70 transition-colors">
+            <div>
+              <h3 id="toggleAnswersTitle" class="text-sm font-bold text-navy">Xem lại toàn bộ câu trả lời của bạn</h3>
+              <p class="text-xs text-slate-400 mt-0.5">Mở rộng để đối chiếu nhanh từng câu hỏi trong phiếu</p>
+            </div>
+            <span id="toggleAnswersIcon" class="text-slate-400 text-xs font-semibold">▼</span>
+          </button>
+          <div id="repAnswersBody" class="hidden px-6 pb-6 pt-3 border-t border-slate-100 space-y-2.5"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="no-print border-t border-slate-200/70 bg-white/60 backdrop-blur-sm py-5 px-4 text-center text-xs text-slate-500">
+    Bộ câu hỏi khảo sát 3 khối (10 – 11 – 12) · Dự án SV_STARTUP lần thứ IX · Trường PTDTNT THPT Đăk Glei (Sở GD&amp;ĐT tỉnh Quảng Ngãi)
+  </footer>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-300 bg-slate-900 text-white px-5 py-3 rounded-xl text-sm font-medium shadow-lg text-center max-w-[92vw]">
+  </div>
+
+  <!-- ==================== JAVASCRIPT APPLICATION ==================== -->
+  <script>
+    // =========================================================================
+    // 0. CẤU HÌNH API ĐỒNG BỘ (CLOUDFLARE WORKER /admin + GOOGLE SHEETS)
+    // =========================================================================
+    const CONFIG_API_URL = '/api/config';
+    const SUBMISSIONS_API_URL = '/api/submissions';
+    const DEFAULT_SHEET_API_URL = "https://script.google.com/macros/s/AKfycbzhQZT6KxzQH_lkiDytXWDGj_bhVAmruUFVIe0yQqmDJblBKZZYQIMD7TsTGa9SdI9qmg/exec";
+
+    // =========================================================================
+    // 1. CONSTANTS, INTERESTS, GRADE METADATA, 36 QUESTIONS & CAREERS
+    // =========================================================================
+    const MY_RESULT_KEY = 'huong_nghiep_dakglei_result_v2';
+    const ADMIN_LOCAL_CONFIG_KEY = 'huong_nghiep_public_config_v1';
+    const PUBLIC_CONFIG_KEY = 'huong_nghiep_dakglei_config_v2';
+    const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
+
+    const DEFAULT_PUBLIC_CONFIG = {
+      schemaVersion: 2,
+      heroBadge: 'Dự án SV_STARTUP lần thứ IX · Trường PTDTNT THPT Đăk Glei',
+      heroTitle: 'Khảo sát nhu cầu hướng nghiệp & chọn ngành học',
+      heroSubtitle: 'Phục vụ nghiên cứu thực trạng và cải tiến nền tảng Web hướng nghiệp miễn phí dành riêng cho học sinh nội trú Trường PTDTNT THPT Đăk Glei.',
+      surveyOpen: true,
+      closedMessage: 'Khảo sát hiện đang tạm đóng. Vui lòng quay lại sau hoặc liên hệ giáo viên hướng dẫn.',
+      showInterests: true
+    };
+
+    let activeInterestGroups = [
+      { id: 'tech', icon: '⚙️', label: 'Kỹ thuật – Công nghệ', desc: 'CNTT, điện, cơ khí' },
+      { id: 'science', icon: '🔬', label: 'Khoa học – Y tế – Nông lâm', desc: 'Y dược, dược liệu, nông nghiệp' },
+      { id: 'creative', icon: '🎨', label: 'Nghệ thuật – Sáng tạo', desc: 'Thiết kế, truyền thông' },
+      { id: 'social', icon: '🤝', label: 'Sư phạm – Xã hội – Công an', desc: 'Giảng dạy, lực lượng vũ trang' },
+      { id: 'business', icon: '💼', label: 'Kinh tế – Du lịch – Dịch vụ', desc: 'Quản trị, du lịch cộng đồng' },
+      { id: 'admin', icon: '📊', label: 'Tài chính – Luật – Thực hành', desc: 'Kế toán, luật, nghề ngắn hạn' }
+    ];
+
+    const GRADE_META = {
+      10: {
+        label: 'Khối 10',
+        totalCount: 11,
+        timeText: '⏱ Khoảng 4 phút',
+        partTitle: 'Phần I: Phiếu khảo sát dành cho học sinh Khối 10',
+        intro: 'Chào bạn học sinh Khối 10! Nhóm dự án khởi nghiệp của trường đang xây dựng nền tảng Web hướng nghiệp miễn phí, thiết kế riêng cho học sinh nội trú Trường PTDTNT THPT Đăk Glei. Những chia sẻ trung thực của bạn trong khoảng 4 phút tới sẽ giúp nhóm thiết kế các công cụ khám phá bản thân thật gần gũi và hữu ích. Mọi thông tin đều hoàn toàn ẩn danh và chỉ phục vụ nghiên cứu dự án. Cảm ơn bạn rất nhiều!',
+        introBoxClass: 'border-blue-600 bg-blue-50/75',
+        introTitleClass: 'text-blue-800',
+        color: '#2563EB',
+        barGrad: 'from-blue-500 to-indigo-600',
+        heroGrad: 'from-slate-900 via-indigo-950 to-blue-900',
+        badge: 'bg-blue-100/80 text-blue-700',
+        pill: 'bg-blue-400/25 text-blue-100 border-blue-300/35',
+        ring: 'border-blue-500 bg-gradient-to-br from-blue-50/90 to-indigo-50/40 ring-2 ring-blue-500/20 shadow-md shadow-blue-500/10'
+      },
+      11: {
+        label: 'Khối 11',
+        totalCount: 11,
+        timeText: '⏱ Khoảng 4 phút',
+        partTitle: 'Phần II: Phiếu khảo sát dành cho học sinh Khối 11',
+        intro: 'Chào bạn học sinh Khối 11! Nhóm dự án khởi nghiệp của trường đang xây dựng nền tảng Web hướng nghiệp miễn phí, thiết kế riêng cho học sinh nội trú Trường PTDTNT THPT Đăk Glei. Ý kiến trung thực của bạn trong khoảng 4 phút tới sẽ giúp nhóm xây dựng kho dữ liệu ngành nghề thực tế và gỡ đúng những băn khoăn của học sinh lớp 11. Mọi thông tin đều hoàn toàn ẩn danh. Cảm ơn bạn rất nhiều!',
+        introBoxClass: 'border-teal-600 bg-teal-50/75',
+        introTitleClass: 'text-teal-800',
+        color: '#0D9488',
+        barGrad: 'from-teal-500 to-emerald-600',
+        heroGrad: 'from-slate-900 via-teal-950 to-emerald-900',
+        badge: 'bg-teal-100/80 text-teal-700',
+        pill: 'bg-teal-400/25 text-teal-100 border-teal-300/35',
+        ring: 'border-teal-500 bg-gradient-to-br from-teal-50/90 to-emerald-50/40 ring-2 ring-teal-500/20 shadow-md shadow-teal-500/10'
+      },
+      12: {
+        label: 'Khối 12',
+        totalCount: 14,
+        timeText: '⏱ Khoảng 5 phút',
+        partTitle: 'Phần III: Phiếu khảo sát dành cho học sinh Khối 12',
+        intro: 'Chào bạn học sinh Khối 12! Nhóm dự án khởi nghiệp của trường đang xây dựng nền tảng Web hướng nghiệp miễn phí, thiết kế riêng cho học sinh nội trú trường mình. Những chia sẻ trung thực của bạn trong khoảng 5 phút tới sẽ giúp nhóm hoàn thiện đúng những công cụ bạn đang cần nhất cho mùa tuyển sinh này. Mọi câu trả lời đều hoàn toàn ẩn danh và chỉ phục vụ nghiên cứu dự án. Cảm ơn bạn rất nhiều!',
+        introBoxClass: 'border-amber-700 bg-amber-50/75',
+        introTitleClass: 'text-amber-900',
+        color: '#B45309',
+        barGrad: 'from-amber-600 to-orange-600',
+        heroGrad: 'from-slate-900 via-amber-950 to-orange-950',
+        badge: 'bg-amber-100/80 text-amber-800',
+        pill: 'bg-amber-400/25 text-amber-100 border-amber-300/35',
+        ring: 'border-amber-600 bg-gradient-to-br from-amber-50/90 to-orange-50/40 ring-2 ring-amber-500/20 shadow-md shadow-amber-500/10'
+      }
+    };
+
+    // =========================================================================
+    // BỘ 36 CÂU HỎI MẶC ĐỊNH TỪ FILE WORD (KHỐI 10: 11 CÂU, KHỐI 11: 11 CÂU, KHỐI 12: 14 CÂU)
+    // Tự động đồng bộ & ghi đè nếu quản trị viên cập nhật từ trang /admin
+    // =========================================================================
+    const DEFAULT_QUESTIONS_BY_GRADE = {
+      10: [
+        {
+          type: 'single',
+          required: true,
+          dim: 'self',
+          hint: 'Chọn 1 đáp án',
+          q: 'Đầu năm lớp 10, bạn đã chọn tổ hợp môn học hiện tại dựa trên cơ sở nào?',
+          opts: [
+            { text: 'Tự mình tìm hiểu trước ngành nghề tương lai rồi mới chọn tổ hợp phù hợp', w: 3 },
+            { text: 'Có tham khảo ý kiến thầy cô/gia đình nhưng vẫn dựa trên sở thích bản thân', w: 2 },
+            { text: 'Chọn theo số đông bạn bè hoặc theo gợi ý chung, chưa nghĩ tới nghề nghiệp', w: 1 },
+            { text: 'Chọn khá ngẫu nhiên, đến giờ vẫn chưa rõ tổ hợp này xét được những ngành nào', w: 0 }
+          ]
+        },
+        {
+          type: 'single',
+          required: true,
+          dim: 'action',
+          hint: 'Chọn 1 đáp án',
+          q: 'Từ đầu năm học đến nay, bạn đã bao giờ tự chủ động tìm hiểu về một nghề nghiệp nào đó chưa?',
+          opts: [
+            { text: 'Chưa bao giờ (vì nghĩ lớp 10 còn quá sớm)', w: 0 },
+            { text: 'Chỉ nghe thoáng qua trên lớp hoặc lướt thấy trên mạng xã hội', w: 1 },
+            { text: 'Có tự lên mạng tìm đọc/xem video vài lần khi tò mò', w: 2 },
+            { text: 'Đã chủ động tìm hiểu thường xuyên và ghi chép lại định hướng của mình', w: 3 }
+          ]
+        },
+        {
+          type: 'likert',
+          required: true,
+          dim: 'self',
+          hint: 'Đánh giá theo thang điểm 1 – 5',
+          q: 'Hiện tại, bạn tự tin mình hiểu rõ điểm mạnh, sở thích và tính cách của bản thân đến mức nào?',
+          scaleLabels: { 1: 'Rất mơ hồ', 2: '', 3: 'Trung bình', 4: '', 5: 'Hiểu rất rõ' }
+        },
+        {
+          type: 'multi',
+          required: true,
+          maxSelect: 2,
+          dim: 'ready',
+          hint: 'Chọn tối đa 2 đáp án',
+          q: 'Điều gì khiến bạn chưa chủ động tìm hiểu về hướng nghiệp ngay từ năm lớp 10?',
+          opts: [
+            { text: 'Nghĩ lớp 10 còn sớm, để lên lớp 11–12 rồi tìm hiểu cũng kịp' },
+            { text: 'Muốn tìm hiểu nhưng không biết bắt đầu từ đâu, tìm trên trang nào' },
+            { text: 'Lịch học và nề nếp sinh hoạt nội trú kín, ít thời gian rảnh dùng thiết bị' },
+            { text: 'Thông tin hướng nghiệp trên mạng quá dài, nhiều thuật ngữ khó hiểu nên ngại đọc' },
+            { text: 'Ngại hỏi thầy cô, anh chị vì sợ hỏi câu ngô nghê' }
+          ]
+        },
+        {
+          type: 'single',
+          required: true,
+          dim: 'info',
+          hint: 'Chọn 1 đáp án',
+          q: 'Tại trường nội trú, bạn thường truy cập web bằng thiết bị nào và trong điều kiện mạng ra sao?',
+          opts: [
+            { text: 'Điện thoại cá nhân (khung giờ được phép), mạng ổn định', w: 3 },
+            { text: 'Điện thoại cá nhân, nhưng mạng Wifi/4G hay yếu hoặc ít dung lượng', w: 2 },
+            { text: 'Máy tính tại phòng tin học của nhà trường', w: 2 },
+            { text: 'Chủ yếu mượn thiết bị khi về nhà cuối tuần / Rất ít cơ hội vào mạng', w: 1 }
+          ]
+        },
+        {
+          type: 'single',
+          required: true,
+          dim: 'info',
+          hint: 'Chọn 1 đáp án',
+          q: 'Nếu web trường mình có bài trắc nghiệm khám phá bản thân (tính cách & nghề phù hợp), bạn thích phiên bản nào nhất để sẵn sàng tự bấm vào làm?',
+          opts: [
+            { text: 'Siêu ngắn (3–5 phút), câu hỏi gần gũi như tình huống đời thường', w: 3 },
+            { text: 'Dạng trò chơi (chọn nhân vật, xử lý tình huống vui)', w: 3 },
+            { text: 'Chuyên sâu (10–15 phút), phân tích thật chi tiết điểm mạnh – điểm yếu', w: 3 },
+            { text: 'Có thể làm lại nhiều lần theo từng học kỳ để xem mình thay đổi thế nào', w: 3 }
+          ]
+        },
+        {
+          type: 'likert',
+          required: true,
+          dim: 'info',
+          hint: 'Đánh giá theo thang điểm 1 – 5',
+          q: 'Bạn đánh giá mức độ cần thiết của tính năng “Nhập tổ hợp môn lớp 10 đang học → Web tự động hiện bản đồ các ngành nghề và trường phù hợp”?',
+          scaleLabels: { 1: 'Không cần thiết', 2: '', 3: 'Trung bình', 4: '', 5: 'Rất cần thiết' }
+        },
+        {
+          type: 'multi',
+          required: true,
+          maxSelect: 2,
+          dim: 'action',
+          hint: 'Chọn tối đa 2 đáp án',
+          q: 'Định dạng nội dung nào trên web sẽ khiến bạn TỰ GIÁC bấm vào xem mỗi tuần mà không cần thầy cô nhắc nhở?',
+          opts: [
+            { text: 'Video ngắn (1–2 phút) giới thiệu nghề nghiệp sinh động' },
+            { text: 'Infographic / Truyện tranh ngắn tóm tắt dễ nhớ' },
+            { text: 'Các câu đố nhanh (Quiz) về ngành nghề có chấm điểm' },
+            { text: 'Bài chia sẻ ngắn gọn, chân thật của các anh chị cựu học sinh Đăk Glei' }
+          ]
+        },
+        {
+          type: 'multi',
+          required: true,
+          maxSelect: 2,
+          dim: 'action',
+          hint: 'Chọn tối đa 2 đáp án',
+          q: 'Cơ chế nào trên web sẽ giúp bạn duy trì thói quen chủ động tìm hiểu nghề nghiệp trong suốt 3 năm nội trú?',
+          opts: [
+            { text: '“Nhiệm vụ hướng nghiệp 5 phút/tuần” để hoàn thành dần mà không bị ngợp' },
+            { text: 'Tích điểm, nhận huy hiệu khi hoàn thành các bài khám phá ngành nghề' },
+            { text: '“Sổ tay mục tiêu cá nhân” lưu lại kết quả test và ngành mình thích trên tài khoản riêng' },
+            { text: 'Không cần tính năng phức tạp, chỉ cần giao diện gọn nhẹ, dễ tra cứu khi cần' }
+          ]
+        },
+        {
+          type: 'single',
+          required: true,
+          dim: 'ready',
+          hint: 'Chọn 1 đáp án',
+          q: 'Nếu nhóm ra mắt bản thử nghiệm Web hướng nghiệp trường mình vào tuần tới, bạn có sẵn sàng tự truy cập trải nghiệm không?',
+          opts: [
+            { text: 'Chắc chắn sẽ tự vào dùng thử ngay', w: 3 },
+            { text: 'Sẽ vào xem nếu giao diện nhẹ, không phải đăng ký rườm rà', w: 2 },
+            { text: 'Có thể vào nếu bạn bè rủ hoặc thầy cô giới thiệu', w: 1 },
+            { text: 'Chưa có nhu cầu', w: 0 }
+          ]
+        },
+        {
+          type: 'text',
+          required: false,
+          dim: 'open',
+          hint: 'Câu hỏi mở – Không bắt buộc',
+          q: 'Có một câu hỏi nào về năng lực bản thân hoặc chuyện chọn nghề mà bạn đang tò mò nhưng chưa từng hỏi ai không?',
+          placeholder: 'Nhập câu hỏi hoặc suy nghĩ của bạn tại đây (không bắt buộc)...'
+        }
+      ],
+      11: [
+        {
+          type: 'single',
+          required: true,
+          dim: 'action',
+          hint: 'Chọn 1 đáp án',
+          q: 'Mức độ chủ động tìm hiểu ngành học/nghề nghiệp của bạn ở năm lớp 11 hiện tại như thế nào?',
+          opts: [
+            { text: 'Chưa chủ động tìm hiểu, định đợi sang lớp 12 mới bắt đầu', w: 0 },
+            { text: 'Chủ yếu tiếp nhận thông tin thụ động qua giờ hướng nghiệp hoặc người khác kể', w: 1 },
+            { text: 'Thỉnh thoảng tự tìm hiểu trên mạng xã hội (TikTok, Facebook, YouTube) khi rảnh', w: 2 },
+            { text: 'Đã chủ động khoanh vùng 2–3 ngành mục tiêu và tìm hiểu khá kỹ về chúng', w: 3 }
+          ]
+        },
+        {
+          type: 'single',
+          required: true,
+          dim: 'info',
+          hint: 'Chọn 1 đáp án',
+          q: 'Với ngành nghề bạn đang quan tâm nhất, bạn đã hiểu rõ “một ngày làm việc thực tế” và “cơ hội xin việc sau khi ra trường” của ngành đó chưa?',
+          opts: [
+            { text: 'Đã tự tìm hiểu và nắm khá rõ thực tế công việc', w: 3 },
+            { text: 'Mới chỉ biết tên ngành và hình dung mơ hồ, chưa rõ thực tế ra sao', w: 2 },
+            { text: 'Hoàn toàn chưa rõ', w: 1 },
+            { text: 'Hiện tại mình vẫn chưa có ngành nào quan tâm cụ thể', w: 0 }
+          ]
+        },
+        {
+          type: 'single',
+          required: true,
+          dim: 'ready',
+          hint: 'Chọn 1 đáp án',
+          q: 'Ngoài con đường thi Đại học, bạn đã chủ động tìm hiểu về các lộ trình khác (Cao đẳng, Trung cấp nghề miễn học phí, xuất khẩu lao động, khởi nghiệp tại địa phương) chưa?',
+          opts: [
+            { text: 'Đã chủ động tìm hiểu và so sánh nhiều lộ trình', w: 3 },
+            { text: 'Có nghe nhắc tới nhưng chưa biết tìm thông tin uy tín ở đâu', w: 2 },
+            { text: 'Chưa từng tìm hiểu vì chỉ nghĩ học xong cấp 3 là phải thi Đại học', w: 1 },
+            { text: 'Chưa nghĩ đến bất kỳ con đường nào', w: 0 }
+          ]
+        },
+        {
+          type: 'multi',
+          required: true,
+          maxSelect: 2,
+          dim: 'ready',
+          hint: 'Chọn tối đa 2 đáp án',
+          q: 'Rào cản lớn nhất khiến học sinh lớp 11 nội trú khó chủ động khám phá thế giới nghề nghiệp là gì?',
+          opts: [
+            { text: 'Chưa từng được nghe người đang làm nghề thật chia sẻ trải nghiệm' },
+            { text: 'Thông tin trên mạng quá hỗn loạn, khó phân biệt thật – giả, quảng cáo – uy tín' },
+            { text: 'Lo ngại hoàn cảnh kinh tế gia đình nên ngại tìm hiểu các ngành mình thích' },
+            { text: 'Không biết đối chiếu lực học hiện tại của mình với yêu cầu của ngành nghề' },
+            { text: 'Áp lực học tập và lịch sinh hoạt nội trú khiến mình ít dành thời gian tìm hiểu' }
+          ]
+        },
+        {
+          type: 'single',
+          required: true,
+          dim: 'action',
+          hint: 'Chọn 1 đáp án',
+          q: 'Khi có thắc mắc về một ngành học hoặc cách chọn trường, phản ứng đầu tiên của bạn thường là gì?',
+          opts: [
+            { text: 'Chủ động lên mạng tra cứu nhiều nguồn để đối chiếu', w: 3 },
+            { text: 'Chủ động hỏi thầy cô hoặc các anh chị khóa trên', w: 3 },
+            { text: 'Hỏi chuyện bạn bè cùng lớp, cùng phòng nội trú', w: 1 },
+            { text: 'Giữ trong lòng vì ngại hỏi hoặc không biết hỏi ai cho đúng', w: 0 }
+          ]
+        },
+        {
+          type: 'multi',
+          required: true,
+          maxSelect: 3,
+          dim: 'info',
+          hint: 'Chọn tối đa 3 đáp án',
+          q: 'Bạn muốn nền tảng web của trường tập trung xây dựng kho dữ liệu sâu nhất về nhóm ngành nào?',
+          opts: [
+            { text: 'Sư phạm – Y tế – Công an / Quân đội' },
+            { text: 'Công nghệ thông tin – Kỹ thuật – Điện, Cơ khí' },
+            { text: 'Nông lâm nghiệp – Dược liệu – Du lịch cộng đồng (gắn với thế mạnh địa phương)' },
+            { text: 'Kinh tế – Quản trị – Truyền thông – Dịch vụ' },
+            { text: 'Nhóm ngành Cao đẳng / Trung cấp nghề thực hành ngắn hạn, sớm có thu nhập' }
+          ]
+        },
+        {
+          type: 'single',
+          required: true,
+          dim: 'action',
+          hint: 'Chọn 1 đáp án',
+          q: 'Nếu web có góc “Kết nối cựu học sinh PTDTNT Đăk Glei (Mentor)” đang học Đại học/Cao đẳng hoặc đã đi làm, bạn sẽ chủ động tương tác theo cách nào?',
+          opts: [
+            { text: 'Gửi câu hỏi ẩn danh trên web để anh chị giải đáp (đỡ ngại lộ tên)', w: 3 },
+            { text: 'Chủ động đọc các bài review ngành học/cuộc sống sinh viên do anh chị viết', w: 2 },
+            { text: 'Tham gia các buổi trò chuyện trực tuyến (livestream/Meet) vào cuối tuần', w: 3 },
+            { text: 'Không có nhu cầu tương tác', w: 0 }
+          ]
+        },
+        {
+          type: 'multi',
+          required: true,
+          maxSelect: 2,
+          dim: 'info',
+          hint: 'Chọn tối đa 2 đáp án',
+          q: 'Tính năng nào trên web sẽ khiến bạn chủ động quay lại sử dụng nhiều lần trong năm lớp 11?',
+          opts: [
+            { text: 'Chuyên mục “Một ngày làm nghề” (mô tả thật áp lực, thu nhập, đầu ra của từng nghề)' },
+            { text: 'Công cụ So sánh 2 ngành nghề đặt cạnh nhau (môn học, học phí, mức lương, nhu cầu tuyển dụng)' },
+            { text: 'Bản đồ cơ hội việc làm tại Quảng Ngãi, khu vực miền Trung – Tây Nguyên và các thành phố lớn' },
+            { text: 'Gợi ý các kỹ năng mềm, hoạt động STEM/ngoại khóa cần rèn ngay từ lớp 11 cho từng ngành' }
+          ]
+        },
+        {
+          type: 'multi',
+          required: true,
+          maxSelect: 2,
+          dim: 'info',
+          hint: 'Chọn tối đa 2 đáp án',
+          q: 'Để bạn dễ dàng tự tra cứu trong quỹ thời gian ngắn ở trường nội trú, yếu tố kỹ thuật nào của web cần được ưu tiên cải tiến nhất?',
+          opts: [
+            { text: 'Tốc độ tải trang cực nhanh ngay cả khi mạng 4G/Wifi yếu' },
+            { text: 'Ngôn ngữ gần gũi, dễ hiểu, giải thích rõ các thuật ngữ tuyển sinh' },
+            { text: 'Có thanh tìm kiếm thông minh hoặc Chatbot hỏi – đáp nhanh 24/7' },
+            { text: 'Giao diện tối ưu cho màn hình điện thoại, ít chữ rối mắt' }
+          ]
+        },
+        {
+          type: 'likert',
+          required: true,
+          dim: 'ready',
+          hint: 'Đánh giá theo thang điểm 1 – 5',
+          q: 'Nếu web có tính năng “Hồ sơ lộ trình cá nhân” (lưu lại các ngành bạn quan tâm và tự nhắc các mốc cần chuẩn bị trước khi lên lớp 12), bạn thấy hữu ích ở mức nào?',
+          scaleLabels: { 1: 'Không hữu ích', 2: '', 3: 'Trung bình', 4: '', 5: 'Rất hữu ích' }
+        },
+        {
+          type: 'text',
+          required: false,
+          dim: 'open',
+          hint: 'Câu hỏi mở – Không bắt buộc',
+          q: 'Nếu ngay bây giờ được hỏi ẩn danh một anh/chị cựu học sinh đang học hoặc làm đúng ngành bạn tò mò, câu hỏi đầu tiên của bạn là gì?',
+          placeholder: 'Nhập câu hỏi bạn muốn gửi ẩn danh tới anh/chị cựu học sinh (không bắt buộc)...'
+        }
+      ],
+      12: [
+        {
+          type: 'single',
+          required: true,
+          dim: 'ready',
+          hint: 'Chọn 1 đáp án',
+          q: 'Mức độ sẵn sàng và chủ động của bạn cho quyết định sau khi tốt nghiệp THPT lúc này đang ở đâu?',
+          opts: [
+            { text: 'Đã chủ động chốt rõ ngành, trường/hệ đào tạo và phương thức xét tuyển', w: 3 },
+            { text: 'Đã có 2–3 lựa chọn trong đầu nhưng vẫn phân vân, chưa đủ dữ liệu để chốt', w: 2 },
+            { text: 'Đang khá hoang mang, chưa biết chọn học tiếp hay đi làm', w: 1 },
+            { text: 'Chưa lên kế hoạch, đợi có điểm thi tốt nghiệp xong mới tính tiếp', w: 0 }
+          ]
+        },
+        {
+          type: 'single',
+          required: true,
+          dim: 'self',
+          hint: 'Chọn 1 đáp án',
+          q: 'Định hướng hiện tại của bạn đang chịu ảnh hưởng lớn nhất từ nguồn nào?',
+          opts: [
+            { text: 'Tự mình tìm hiểu, đối chiếu năng lực, điều kiện kinh tế và quyết định', w: 3 },
+            { text: 'Chủ yếu theo định hướng, mong muốn của bố mẹ và người thân', w: 1 },
+            { text: 'Đi theo lựa chọn của nhóm bạn thân cho có bạn đồng hành', w: 1 },
+            { text: 'Chưa rõ, thấy trường nào vừa điểm thì nộp', w: 0 }
+          ]
+        },
+        {
+          type: 'single',
+          required: true,
+          dim: 'info',
+          hint: 'Chọn 1 đáp án',
+          q: 'Bạn đã tự chủ động tra cứu điểm chuẩn 3 năm gần nhất và các phương thức xét tuyển (học bạ, thi THPT, ĐGNL...) của các trường mình quan tâm chưa?',
+          opts: [
+            { text: 'Đã tự tra cứu, ghi chép và so sánh đầy đủ', w: 3 },
+            { text: 'Mới xem lướt qua một vài nơi, chưa nắm chắc cách tính điểm ưu tiên', w: 2 },
+            { text: 'Chưa tự tra cứu vì thấy thông tin tuyển sinh mỗi trường một kiểu, quá rối', w: 0 },
+            { text: 'Không có dự định xét tuyển Đại học/Cao đẳng', w: 2 }
+          ]
+        },
+        {
+          type: 'single',
+          required: true,
+          dim: 'info',
+          hint: 'Chọn 1 đáp án',
+          q: 'Bạn đã chủ động tìm hiểu về chi phí ăn ở, học phí thực tế và các chính sách đặc thù dành cho học sinh DTTS (cử tuyển, dự bị ĐH, miễn giảm học phí, trợ cấp học nghề, học bổng) chưa?',
+          opts: [
+            { text: 'Đã tìm hiểu kỹ và đã trao đổi bài toán tài chính với gia đình', w: 3 },
+            { text: 'Có nghe nói về các chính sách nhưng chưa biết điều kiện cụ thể và cách làm hồ sơ', w: 2 },
+            { text: 'Hoàn toàn chưa tìm hiểu vì không biết tra cứu ở nguồn nào chính xác', w: 0 },
+            { text: 'Không quan tâm đến mục này', w: 1 }
+          ]
+        },
+        {
+          type: 'multi',
+          required: true,
+          maxSelect: 3,
+          dim: 'ready',
+          hint: 'Chọn tối đa 3 đáp án',
+          q: 'Điều gì đang khiến bạn chần chừ, mất tự tin hoặc khó chủ động nhất trong việc chốt nguyện vọng?',
+          opts: [
+            { text: 'Lo lắng điểm thi thử chưa đủ chạm ngưỡng điểm chuẩn ngành mình thích' },
+            { text: 'Áp lực nặng nề về học phí và chi phí sinh hoạt khi đi học xa nhà' },
+            { text: 'Thiếu thông tin rõ ràng, tập trung về học bổng và chính sách ưu tiên DTTS' },
+            { text: 'Gia đình chưa đồng thuận hoặc lo ngại con đi học xa (đặc biệt về chi phí/an toàn)' },
+            { text: 'Lo học xong 4 năm ra trường khó xin việc, lãng phí công sức của gia đình' },
+            { text: 'Quá nhiều thông tin tuyển sinh rời rạc, sợ tự làm hồ sơ bị sai sót' }
+          ]
+        },
+        {
+          type: 'single',
+          required: true,
+          dim: 'action',
+          hint: 'Chọn 1 đáp án',
+          q: 'Bạn đã chủ động chuẩn bị “Phương án B” (kế hoạch dự phòng) nếu không đạt nguyện vọng 1 chưa?',
+          opts: [
+            { text: 'Đã có phương án B rõ ràng (trường thấp điểm hơn, dự bị ĐH hoặc Cao đẳng/học nghề)', w: 3 },
+            { text: 'Mới nghĩ thoáng qua trong đầu chứ chưa tìm hiểu thông tin cụ thể', w: 1 },
+            { text: 'Chưa nghĩ tới, nếu không đậu mới bắt đầu tìm hướng khác', w: 0 }
+          ]
+        },
+        {
+          type: 'multi',
+          required: true,
+          maxSelect: 2,
+          dim: 'info',
+          hint: 'Chọn tối đa 2 đáp án',
+          q: 'Với những bạn đang cân nhắc lộ trình Cao đẳng, Trung cấp nghề hoặc đi làm sớm, thông tin nào bạn đang cần nhất để tự tin ra quyết định?',
+          opts: [
+            { text: 'Danh sách các trường nghề uy tín có miễn học phí, hỗ trợ nội trú cho học sinh DTTS' },
+            { text: 'Thời gian học ngắn hạn và mức độ cam kết giới thiệu việc làm đầu ra' },
+            { text: 'Mức lương thực tế sau 1–3 năm làm nghề so với tốt nghiệp Đại học' },
+            { text: 'Mình chỉ tập trung xét tuyển Đại học nên không cần mục này' }
+          ]
+        },
+        {
+          type: 'single',
+          required: true,
+          dim: 'action',
+          hint: 'Chọn 1 đáp án',
+          q: 'Khi gặp vướng mắc về chọn trường hay áp lực tâm lý mùa thi, bạn thường chủ động tìm sự hỗ trợ từ đâu?',
+          opts: [
+            { text: 'Hỏi trực tiếp thầy cô chủ nhiệm / thầy cô tư vấn hướng nghiệp', w: 3 },
+            { text: 'Nhắn tin hỏi các anh chị cựu học sinh đi trước', w: 3 },
+            { text: 'Tự tìm kiếm trên Google, nhóm tuyển sinh hoặc hỏi công cụ AI', w: 2 },
+            { text: 'Ít khi hỏi ai vì ngại làm phiền hoặc ngại chia sẻ hoàn cảnh riêng', w: 0 }
+          ]
+        },
+        {
+          type: 'matrix',
+          required: true,
+          dim: 'info',
+          hint: 'Đánh dấu 1 mức độ cho từng dòng',
+          q: 'Đánh giá mức độ CẦN THIẾT của các công cụ hành động trên Website dành riêng cho Khối 12:',
+          columns: ['Không cần', 'Bình thường', 'Rất cần thiết'],
+          rows: [
+            {
+              title: 'Bộ lọc thông minh:',
+              desc: 'Nhập mức điểm dự kiến + mức học phí gia đình chi trả được → gợi ý danh sách trường/ngành vừa sức'
+            },
+            {
+              title: 'Cẩm nang “Chính sách & Học bổng DTTS”:',
+              desc: 'Tổng hợp điều kiện miễn giảm học phí, cử tuyển, dự bị ĐH, học bổng viết ngắn gọn, dễ tra'
+            },
+            {
+              title: 'Bảng so sánh lộ trình:',
+              desc: 'Đặt cạnh nhau Đại học vs. Cao đẳng nghề (tổng chi phí – thời gian – thu nhập dự kiến)'
+            },
+            {
+              title: 'Checklist tự làm hồ sơ tuyển sinh:',
+              desc: 'Các mốc thời gian và giấy tờ cần chuẩn bị để học sinh tự theo dõi không sót việc'
+            },
+            {
+              title: 'Hộp thư hỏi – đáp ẩn danh:',
+              desc: 'Kết nối hỏi đáp trực tiếp với cựu học sinh và chuyên gia tuyển sinh'
+            }
+          ]
+        },
+        {
+          type: 'single',
+          required: true,
+          dim: 'action',
+          hint: 'Chọn 1 đáp án',
+          q: 'Nếu web tích hợp Trợ lý tra cứu tự động (Chatbot) cho phép bạn gõ câu hỏi tự nhiên (ví dụ: “Điểm 20 khối C, học sinh DTTS muốn học ngành nào miễn học phí?”), bạn có muốn sử dụng không?',
+          opts: [
+            { text: 'Rất muốn dùng, vì hỏi nhanh và không ngại bị đánh giá', w: 3 },
+            { text: 'Có thể dùng để tham khảo thêm bên cạnh tự lọc thông tin', w: 2 },
+            { text: 'Không cần, mình thích tự bấm xem danh mục có sẵn hơn', w: 1 }
+          ]
+        },
+        {
+          type: 'multi',
+          required: true,
+          maxSelect: 2,
+          dim: 'info',
+          hint: 'Chọn tối đa 2 đáp án',
+          q: 'Để bạn chủ động tra cứu được ngay trong 10 phút nghỉ giải lao tại ký túc xá, web cần tối ưu cách hiển thị nào nhất?',
+          opts: [
+            { text: 'Tóm tắt dạng bảng so sánh / gạch đầu dòng cực ngắn gọn' },
+            { text: 'Có nút “Lưu trường/ngành yêu thích” để lần sau vào xem tiếp không bị mất' },
+            { text: 'Cho phép tải ảnh/file PDF tóm tắt về điện thoại để xem lại lúc không có mạng' },
+            { text: 'Giao diện nhẹ, không cần đăng nhập phức tạp vẫn tra cứu được ngay' }
+          ]
+        },
+        {
+          type: 'single',
+          required: true,
+          dim: 'ready',
+          hint: 'Chọn 1 đáp án',
+          q: 'Nếu web có trang tóm tắt ngắn gọn (về học phí, học bổng DTTS, đầu ra việc làm) dễ hiểu với người lớn, bạn có sẵn sàng mở cho bố mẹ/người thân xem cùng để gia đình ủng hộ lựa chọn của bạn không?',
+          opts: [
+            { text: 'Rất sẵn sàng — mình đang rất cần nguồn thông tin uy tín để thuyết phục gia đình', w: 3 },
+            { text: 'Có thể mở cho bố mẹ xem khi về nhà cuối tuần/dịp lễ', w: 2 },
+            { text: 'Mình tự xem và tự quyết định là chính', w: 1 }
+          ]
+        },
+        {
+          type: 'single',
+          required: true,
+          dim: 'action',
+          hint: 'Chọn 1 đáp án',
+          q: 'Nếu trên website có chuyên mục “Thông tin tuyển sinh & Học bổng chính thống” (tổng hợp thông báo tuyển sinh, suất học bổng, chế độ miễn học phí từ các trường ĐH, CĐ, Trường nghề uy tín kèm đường dẫn trực tiếp đến trang chính thức của trường), bạn có chủ động vào tra cứu và tìm hiểu không?',
+          opts: [
+            { text: 'Chắc chắn sẽ chủ động vào tra cứu thường xuyên để không bỏ lỡ cơ hội', w: 3 },
+            { text: 'Sẽ vào xem những trường hoặc ngành đúng với dự định của mình', w: 2 },
+            { text: 'Chỉ xem tham khảo nếu có người nhắc hoặc gửi đường dẫn', w: 1 },
+            { text: 'Không có nhu cầu sử dụng mục này', w: 0 }
+          ]
+        },
+        {
+          type: 'text',
+          required: false,
+          dim: 'open',
+          hint: 'Câu hỏi mở – Không bắt buộc',
+          q: 'Ngay lúc này, câu hỏi cấp bách nhất hoặc nỗi lo lớn nhất về chuyện chọn ngành, học phí, điểm chuẩn mà bạn muốn Website giải đáp ngay cho bạn là gì?',
+          placeholder: 'Nhập câu hỏi hoặc nỗi lo của bạn tại đây (không bắt buộc)...'
+        }
+      ]
+    };
+
+    let activeQuestionsByGrade = JSON.parse(JSON.stringify(DEFAULT_QUESTIONS_BY_GRADE));
+
+    // Chuẩn hóa câu hỏi từ /admin (hỗ trợ cả 'multiple'/'multi', 'scale'/'likert', 'matrix', 'text', 'single')
+    function normalizeIncomingQuestion(rawQ) {
+      if (!rawQ || typeof rawQ !== 'object') return null;
+      let rawType = rawQ.type || 'single';
+      if (rawType === 'multiple') rawType = 'multi';
+      if (rawType === 'scale') rawType = 'likert';
+
+      const required = rawQ.required !== undefined ? Boolean(rawQ.required) : rawType !== 'text';
+      const item = {
+        type: rawType,
+        required,
+        dim: rawQ.dim || 'self',
+        q: String(rawQ.q || '').trim()
+      };
+
+      if (rawType === 'multi') {
+        const maxSelect = Number.isFinite(Number(rawQ.maxSelect)) ? Number(rawQ.maxSelect) : 2;
+        item.maxSelect = maxSelect;
+        item.hint = rawQ.hint || (maxSelect > 0 ? `Chọn tối đa ${maxSelect} đáp án` : 'Có thể chọn nhiều đáp án');
+        item.opts = Array.isArray(rawQ.opts) ? rawQ.opts.map((o) => typeof o === 'string' ? { text: o } : o) : [];
+      } else if (rawType === 'likert') {
+        item.hint = rawQ.hint || 'Đánh giá theo thang điểm 1 – 5';
+        if (rawQ.scaleLabels && typeof rawQ.scaleLabels === 'object') {
+          item.scaleLabels = rawQ.scaleLabels;
+        } else {
+          item.scaleLabels = {
+            1: rawQ.scaleMinLabel || 'Rất thấp',
+            2: '',
+            3: rawQ.scaleMidLabel || 'Trung bình',
+            4: '',
+            5: rawQ.scaleMaxLabel || 'Rất cao'
+          };
+        }
+      } else if (rawType === 'matrix') {
+        item.hint = rawQ.hint || 'Đánh dấu 1 mức độ cho từng dòng';
+        item.columns = Array.isArray(rawQ.columns) && rawQ.columns.length >= 2
+          ? rawQ.columns.map(String)
+          : ['Không cần', 'Bình thường', 'Rất cần thiết'];
+        item.rows = Array.isArray(rawQ.rows)
+          ? rawQ.rows.map((r) => {
+              if (r && typeof r === 'object' && r.title !== undefined) {
+                return { title: String(r.title), desc: String(r.desc || '') };
+              }
+              const s = String(r || '');
+              const colonIdx = s.indexOf(':');
+              if (colonIdx > 0 && colonIdx < 80) {
+                return { title: s.slice(0, colonIdx + 1).trim(), desc: s.slice(colonIdx + 1).trim() };
+              }
+              return { title: s, desc: '' };
+            })
+          : [];
+      } else if (rawType === 'text') {
+        item.hint = rawQ.hint || (required ? 'Câu hỏi mở – Bắt buộc' : 'Câu hỏi mở – Không bắt buộc');
+        item.placeholder = rawQ.placeholder || 'Nhập câu trả lời của bạn tại đây...';
+      } else {
+        item.type = 'single';
+        item.hint = rawQ.hint || 'Chọn 1 đáp án';
+        item.opts = Array.isArray(rawQ.opts) ? rawQ.opts.map((o) => typeof o === 'string' ? { text: o, w: 1 } : o) : [];
+      }
+      return item;
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    const CAREERS_DB = [
+      {
+        id: 'sw_ai',
+        name: 'Kỹ sư Phần mềm & Trí tuệ nhân tạo (AI)',
+        cluster: 'Công nghệ thông tin',
+        interests: ['tech', 'science'],
+        subjects: ['Khoa học Tự nhiên (Toán-Lý-Hóa-Sinh)', 'Kết hợp Công nghệ - Tin học'],
+        examBlocks: 'A00, A01, D01, ĐGNL / ĐGTD',
+        pathways: ['Đại học', 'Cao đẳng CNTT'],
+        skills: ['Tư duy thuật toán', 'Lập trình Python/JS', 'Tiếng Anh chuyên ngành'],
+        outlook: 'Nhu cầu nhân lực cao, thu nhập cạnh tranh, cơ hội làm việc tại các đô thị lớn và làm việc từ xa.',
+        aiNote: 'AI tự động hóa viết mã cơ bản; kỹ sư giỏi kiến trúc hệ thống và tích hợp AI càng được săn đón.',
+        keywords: ['it', 'lập trình', 'ai', 'phần mềm', 'máy tính', 'công nghệ']
+      },
+      {
+        id: 'mechatronics',
+        name: 'Kỹ thuật Điện – Cơ khí & Tự động hóa',
+        cluster: 'Kỹ thuật & Công nghiệp',
+        interests: ['tech', 'science'],
+        subjects: ['Khoa học Tự nhiên (Toán-Lý-Hóa-Sinh)', 'Kết hợp Công nghệ - Tin học'],
+        examBlocks: 'A00, A01, ĐGTD',
+        pathways: ['Đại học', 'Cao đẳng / Trung cấp nghề'],
+        skills: ['Vận hành & bảo trì điện – cơ khí', 'Thiết kế CAD/3D', 'An toàn kỹ thuật'],
+        outlook: 'Nhu cầu tuyển dụng rất cao tại các khu công nghiệp Dung Quất (Quảng Ngãi), miền Trung – Tây Nguyên và toàn quốc; nhiều trường nghề miễn học phí cho học sinh DTTS.',
+        aiNote: 'Kết hợp tự động hóa giúp kỹ thuật viên làm việc an toàn hơn, tay nghề thực tế luôn được trọng dụng.',
+        keywords: ['cơ khí', 'điện', 'tự động hóa', 'robot', 'kỹ thuật', 'sửa chữa', 'nghề']
+      },
+      {
+        id: 'agro_herb',
+        name: 'Nông lâm nghiệp Công nghệ cao & Dược liệu',
+        cluster: 'Nông lâm & Dược liệu địa phương',
+        interests: ['science', 'tech', 'business'],
+        subjects: ['Khoa học Tự nhiên (Toán-Lý-Hóa-Sinh)', 'Khác'],
+        examBlocks: 'A00, B00, D07, D08',
+        pathways: ['Đại học', 'Cao đẳng Nông lâm'],
+        skills: ['Kỹ thuật trồng & chế biến dược liệu', 'Quản lý rừng bền vững', 'Khởi nghiệp nông sản'],
+        outlook: 'Gắn trực tiếp với thế mạnh bản địa (sâm Ngọc Linh, dược liệu vùng cao, nông nghiệp sạch), nhiều cơ hội khởi nghiệp tại địa phương.',
+        aiNote: 'Cảm biến IoT và AI hỗ trợ theo dõi đất đai, sâu bệnh; kiến thức bản địa kết hợp kỹ thuật mới tạo lợi thế lớn.',
+        keywords: ['nông nghiệp', 'lâm nghiệp', 'dược liệu', 'sâm', 'rừng', 'địa phương', 'trồng trọt']
+      },
+      {
+        id: 'medicine_clinical',
+        name: 'Y khoa – Điều dưỡng – Y tế cộng đồng',
+        cluster: 'Y tế & Sức khỏe',
+        interests: ['science', 'social'],
+        subjects: ['Khoa học Tự nhiên (Toán-Lý-Hóa-Sinh)'],
+        examBlocks: 'B00, A00, D08',
+        pathways: ['Đại học', 'Cao đẳng Y tế / Cử tuyển'],
+        skills: ['Chăm sóc & chẩn đoán sức khỏe', 'Chịu áp lực tốt', 'Y đức & giao tiếp cộng đồng'],
+        outlook: 'Nhu cầu cao tại các tuyến y tế cơ sở và bệnh viện; học sinh DTTS có thêm cơ hội theo diện cử tuyển hoặc dự bị Đại học.',
+        aiNote: 'AI hỗ trợ đọc phim xét nghiệm, nhưng bác sĩ và điều dưỡng vẫn trực tiếp chăm sóc và đồng hành cùng bệnh nhân.',
+        keywords: ['bác sĩ', 'y khoa', 'y tế', 'điều dưỡng', 'chữa bệnh', 'dược']
+      },
+      {
+        id: 'teacher_edtech',
+        name: 'Sư phạm & Giáo dục phổ thông (Miễn học phí)',
+        cluster: 'Giáo dục & Đào tạo',
+        interests: ['social', 'creative'],
+        subjects: ['Khoa học Xã hội (Văn-Sử-Địa-GDKTPL)', 'Khoa học Tự nhiên (Toán-Lý-Hóa-Sinh)', 'Kết hợp Ngoại ngữ - Kinh tế'],
+        examBlocks: 'C00, D01, A00, B00',
+        pathways: ['Đại học Sư phạm (Nghị định 116)'],
+        skills: ['Sư phạm & truyền cảm hứng', 'Thiết kế học liệu số', 'Thấu hiểu tâm lý học sinh'],
+        outlook: 'Được nhà nước hỗ trợ 100% học phí và sinh hoạt phí theo Nghị định 116; cơ hội công tác ổn định tại địa phương.',
+        aiNote: 'AI hỗ trợ soạn bài; giáo viên giữ vai trò dẫn dắt nhân cách, tư duy và cảm xúc học trò.',
+        keywords: ['giáo viên', 'sư phạm', 'dạy học', 'giáo dục', 'miễn học phí']
+      },
+      {
+        id: 'police_military',
+        name: 'Công an nhân dân & Quân đội nhân dân',
+        cluster: 'An ninh & Quốc phòng',
+        interests: ['social', 'admin'],
+        subjects: ['Khoa học Tự nhiên (Toán-Lý-Hóa-Sinh)', 'Khoa học Xã hội (Văn-Sử-Địa-GDKTPL)'],
+        examBlocks: 'A00, A01, C00, C03, D01',
+        pathways: ['Học viện / Đại học khối CA – QĐ'],
+        skills: ['Kỷ luật & thể lực tốt', 'Pháp luật & nghiệp vụ', 'Bản lĩnh tâm lý'],
+        outlook: 'Được miễn hoàn toàn học phí và chi phí ăn ở, phân công công tác ngay sau khi tốt nghiệp; lưu ý khám sức khỏe và sơ tuyển sớm.',
+        aiNote: 'An ninh mạng và công nghệ số ngày càng quan trọng trong nghiệp vụ hiện đại.',
+        keywords: ['công an', 'quân đội', 'bộ đội', 'an ninh', 'cảnh sát', 'miễn học phí']
+      },
+      {
+        id: 'tourism_community',
+        name: 'Du lịch cộng đồng & Quản trị Khách sạn',
+        cluster: 'Du lịch & Dịch vụ',
+        interests: ['social', 'business', 'creative'],
+        subjects: ['Kết hợp Ngoại ngữ - Kinh tế', 'Khoa học Xã hội (Văn-Sử-Địa-GDKTPL)'],
+        examBlocks: 'D01, C00, D14, D15',
+        pathways: ['Đại học', 'Cao đẳng Du lịch'],
+        skills: ['Giao tiếp & ngoại ngữ', 'Tổ chức tour văn hóa bản địa', 'Quản lý lưu trú – dịch vụ'],
+        outlook: 'Du lịch sinh thái và du lịch văn hóa Tây Nguyên – Quảng Ngãi phát triển mạnh, nhiều cơ hội thực tập hưởng lương sớm.',
+        aiNote: 'AI hỗ trợ đặt phòng và dịch cơ bản; bản sắc văn hóa và sự hiếu khách chân thật là giá trị không thể thay thế.',
+        keywords: ['du lịch', 'khách sạn', 'hướng dẫn viên', 'nhà hàng', 'cộng đồng', 'văn hóa']
+      },
+      {
+        id: 'ux_ui',
+        name: 'Thiết kế Đồ họa số & UX/UI',
+        cluster: 'Thiết kế & Sáng tạo',
+        interests: ['creative', 'tech'],
+        subjects: ['Kết hợp Công nghệ - Tin học', 'Khoa học Xã hội (Văn-Sử-Địa-GDKTPL)', 'Kết hợp Ngoại ngữ - Kinh tế', 'Khác'],
+        examBlocks: 'H00, V00, D01, A01',
+        pathways: ['Đại học', 'Cao đẳng Thiết kế'],
+        skills: ['Figma / Photoshop / Illustrator', 'Tư duy thẩm mỹ', 'Nghiên cứu trải nghiệm người dùng'],
+        outlook: 'Nhu cầu lớn tại doanh nghiệp công nghệ, thương mại điện tử và làm việc tự do (freelance).',
+        aiNote: 'AI tạo hình ảnh nháp nhanh; nhà thiết kế giỏi kiểm soát thông điệp và trải nghiệm người dùng.',
+        keywords: ['thiết kế', 'đồ họa', 'ux', 'ui', 'vẽ', 'mỹ thuật']
+      },
+      {
+        id: 'digital_media',
+        name: 'Truyền thông Đa phương tiện & Sáng tạo Nội dung',
+        cluster: 'Báo chí & Truyền thông',
+        interests: ['creative', 'business', 'social'],
+        subjects: ['Khoa học Xã hội (Văn-Sử-Địa-GDKTPL)', 'Kết hợp Ngoại ngữ - Kinh tế'],
+        examBlocks: 'C00, D01, D14, D15',
+        pathways: ['Đại học', 'Cao đẳng Truyền thông'],
+        skills: ['Kể chuyện (Storytelling)', 'Quay dựng video/podcast', 'Quản trị kênh mạng xã hội'],
+        outlook: 'Năng động, có thể quảng bá sản phẩm địa phương, thương hiệu du lịch hoặc làm việc tại các công ty truyền thông.',
+        aiNote: 'AI hỗ trợ biên tập nhanh; câu chuyện chân thật và góc nhìn nhân văn tạo nên sức hút.',
+        keywords: ['truyền thông', 'báo chí', 'content', 'video', 'sáng tạo']
+      },
+      {
+        id: 'digital_marketing',
+        name: 'Digital Marketing & Thương mại điện tử',
+        cluster: 'Kinh doanh & Marketing',
+        interests: ['business', 'creative'],
+        subjects: ['Kết hợp Ngoại ngữ - Kinh tế', 'Khoa học Xã hội (Văn-Sử-Địa-GDKTPL)', 'Kết hợp Công nghệ - Tin học'],
+        examBlocks: 'D01, A01, C00, D07',
+        pathways: ['Đại học', 'Cao đẳng Thực hành'],
+        skills: ['Nghiên cứu thị trường', 'Bán hàng trực tuyến & SEO', 'Phân tích hành vi khách hàng'],
+        outlook: 'Cơ hội việc làm rộng mở từ doanh nghiệp lớn đến kinh doanh nông sản, đặc sản trực tuyến.',
+        aiNote: 'AI hỗ trợ viết nội dung mẫu; người làm nghề cần chiến lược và hiểu sâu khách hàng.',
+        keywords: ['marketing', 'kinh doanh', 'bán hàng', 'thương mại', 'quảng cáo']
+      },
+      {
+        id: 'logistics',
+        name: 'Quản trị Chuỗi cung ứng & Logistics',
+        cluster: 'Kinh doanh & Thương mại',
+        interests: ['business', 'admin', 'tech'],
+        subjects: ['Kết hợp Ngoại ngữ - Kinh tế', 'Khoa học Tự nhiên (Toán-Lý-Hóa-Sinh)'],
+        examBlocks: 'A00, A01, D01, D07',
+        pathways: ['Đại học', 'Cao đẳng Logistics'],
+        skills: ['Điều phối vận tải & kho bãi', 'Tiếng Anh thương mại', 'Quản lý quy trình'],
+        outlook: 'Kinh tế cảng biển miền Trung và thương mại điện tử phát triển mạnh tạo nhu cầu nhân lực logistics rất cao.',
+        aiNote: 'Phần mềm tối ưu tuyến đường hỗ trợ công việc; nhân sự trực tiếp điều phối và xử lý sự cố luôn cần thiết.',
+        keywords: ['logistics', 'xuất nhập khẩu', 'chuỗi cung ứng', 'vận tải']
+      },
+      {
+        id: 'fintech_accounting',
+        name: 'Kế toán – Kiểm toán & Tài chính Ngân hàng',
+        cluster: 'Tài chính & Kế toán',
+        interests: ['admin', 'business'],
+        subjects: ['Kết hợp Ngoại ngữ - Kinh tế', 'Khoa học Tự nhiên (Toán-Lý-Hóa-Sinh)'],
+        examBlocks: 'A00, A01, D01, D07',
+        pathways: ['Đại học', 'Cao đẳng Kế toán'],
+        skills: ['Phân tích báo cáo tài chính', 'Chuẩn mực kế toán & thuế', 'Cẩn trọng với số liệu'],
+        outlook: 'Ổn định, hầu như mọi cơ quan, doanh nghiệp và hợp tác xã đều cần nhân sự kế toán – tài chính.',
+        aiNote: 'Phần mềm tự động hóa nhập chứng từ; nhân sự tập trung vào phân tích và quản trị rủi ro.',
+        keywords: ['kế toán', 'tài chính', 'ngân hàng', 'kiểm toán', 'tiền']
+      },
+      {
+        id: 'economic_law',
+        name: 'Luật & Hành chính công',
+        cluster: 'Pháp luật & Hành chính',
+        interests: ['admin', 'social', 'business'],
+        subjects: ['Khoa học Xã hội (Văn-Sử-Địa-GDKTPL)', 'Kết hợp Ngoại ngữ - Kinh tế'],
+        examBlocks: 'C00, D01, A01',
+        pathways: ['Đại học'],
+        skills: ['Tư duy lập luận chặt chẽ', 'Am hiểu văn bản pháp luật', 'Kỹ năng tư vấn'],
+        outlook: 'Cơ hội làm việc tại cơ quan nhà nước, tòa án, văn phòng luật sư hoặc pháp chế doanh nghiệp.',
+        aiNote: 'AI hỗ trợ tra cứu điều luật nhanh; lập luận, hòa giải và bảo vệ quyền lợi thuộc về con người.',
+        keywords: ['luật', 'pháp lý', 'luật sư', 'hành chính']
+      },
+      {
+        id: 'vocational_fast',
+        name: 'Kỹ thuật Thực hành Ngắn hạn (Ô tô – Điện lạnh – Chế biến)',
+        cluster: 'Cao đẳng / Trung cấp nghề thực hành',
+        interests: ['tech', 'admin'],
+        subjects: ['Khoa học Tự nhiên (Toán-Lý-Hóa-Sinh)', 'Kết hợp Công nghệ - Tin học', 'Khác'],
+        examBlocks: 'Xét học bạ THPT (không áp lực điểm thi ĐH)',
+        pathways: ['Cao đẳng nghề / Trung cấp nghề (Miễn học phí DTTS)'],
+        skills: ['Thực hành tay nghề 70%', 'Sửa chữa & vận hành thiết bị', 'Sớm đi làm có thu nhập'],
+        outlook: 'Thời gian học ngắn (1,5 – 2,5 năm), học sinh DTTS nội trú được hưởng chính sách miễn giảm học phí và hỗ trợ nội trú, sớm có thu nhập ổn định giúp gia đình.',
+        aiNote: 'Nghề kỹ thuật tay nghề trực tiếp rất khó bị AI thay thế và có thể tự mở xưởng/dịch vụ tại quê nhà.',
+        keywords: ['cao đẳng', 'trung cấp', 'học nghề', 'ô tô', 'điện lạnh', 'đi làm sớm', 'thu nhập']
+      }
+    ];
+
+    // =========================================================================
+    // 2. ANSWER FORMATTERS & EVALUATION ENGINE (SUPPORTS ALL 5 QUESTION TYPES)
+    // =========================================================================
+    function getQuestionsForGrade(grade) {
+      return activeQuestionsByGrade[grade] || DEFAULT_QUESTIONS_BY_GRADE[grade] || DEFAULT_QUESTIONS_BY_GRADE[10];
+    }
+
+    function formatAnswerReadable(qObj, ansVal) {
+      if (ansVal === null || ansVal === undefined) return 'Chưa trả lời';
+      if (qObj.type === 'single') {
+        const opt = qObj.opts[ansVal];
+        return opt ? `${LETTERS[ansVal] || ''}. ${opt.text}` : 'Chưa trả lời';
+      }
+      if (qObj.type === 'multi') {
+        if (!Array.isArray(ansVal) || !ansVal.length) return 'Chưa chọn';
+        return ansVal.map((i) => qObj.opts[i]?.text).filter(Boolean).join(' ; ');
+      }
+      if (qObj.type === 'likert') {
+        const lbl = qObj.scaleLabels?.[ansVal];
+        return lbl ? `${ansVal} / 5 (${lbl})` : `${ansVal} / 5`;
+      }
+      if (qObj.type === 'matrix') {
+        if (!Array.isArray(ansVal)) return 'Chưa đánh giá';
+        return qObj.rows.map((r, rIdx) => {
+          const colIdx = ansVal[rIdx];
+          const colLabel = qObj.columns[colIdx] || 'Chưa chọn';
+          return `${r.title} ${colLabel}`;
+        }).join(' | ');
+      }
+      if (qObj.type === 'text') {
+        const trimmed = String(ansVal || '').trim();
+        return trimmed ? trimmed : '(Không ghi)';
+      }
+      return String(ansVal);
+    }
+
+    function evaluateSubmission(rec) {
+      const qs = getQuestionsForGrade(rec.grade);
+      let rawSum = 0;
+      let maxSum = 0;
+
+      qs.forEach((qObj, idx) => {
+        const val = rec.answers[idx];
+        if (qObj.type === 'single' && typeof val === 'number') {
+          const w = qObj.opts[val]?.w;
+          if (typeof w === 'number') {
+            rawSum += w;
+            maxSum += Math.max(...qObj.opts.map((o) => o.w ?? 0));
+          }
+        } else if (qObj.type === 'likert' && typeof val === 'number') {
+          if (rec.grade === 10 && idx === 2) {
+            rawSum += (val - 1);
+            maxSum += 4;
+          }
+        }
+      });
+
+      const overallScore = maxSum ? Math.round((rawSum / maxSum) * 100) : 60;
+      let tier = 'low';
+      let tierLabel = 'Cần đồng hành sớm';
+      let tierSummary = 'Bạn còn khá nhiều băn khoăn và chưa có nhiều nguồn thông tin tin cậy; hãy tận dụng các công cụ ẩn danh trên Web và trao đổi sớm với thầy cô.';
+
+      if (overallScore >= 75) {
+        tier = 'high';
+        tierLabel = 'Chủ động vững vàng';
+        tierSummary = 'Bạn có tinh thần chủ động rất tốt trong việc tìm hiểu ngành nghề, kiểm chứng thông tin và chuẩn bị kế hoạch cho bản thân.';
+      } else if (overallScore >= 50) {
+        tier = 'mid';
+        tierLabel = 'Đang hình thành thói quen';
+        tierSummary = 'Bạn đã bắt đầu quan tâm đến định hướng tương lai, chỉ cần thêm công cụ tra cứu gọn nhẹ và thông tin thực tế để tự tin hơn.';
+      }
+
+      const alerts = [];
+      if (rec.grade === 10) {
+        if (rec.answers[0] >= 2) {
+          alerts.push({
+            level: 'warn',
+            title: 'Tổ hợp môn chọn theo cảm tính hoặc số đông',
+            desc: 'Hãy sớm xem bản đồ liên kết giữa tổ hợp môn lớp 10 bạn đang học và các ngành nghề/trường Đại học – Cao đẳng phù hợp để mở rộng cơ hội.'
+          });
+        }
+        if (rec.answers[1] <= 1 || (Array.isArray(rec.answers[3]) && rec.answers[3].includes(0))) {
+          alerts.push({
+            level: 'info',
+            title: 'Đừng đợi đến lớp 11–12 mới bắt đầu tìm hiểu',
+            desc: 'Chỉ cần dành 5 phút mỗi tuần làm trắc nghiệm ngắn hoặc đọc chia sẻ của cựu học sinh Đăk Glei sẽ giúp bạn bớt áp lực khi chọn ngành về sau.'
+          });
+        }
+        if (Array.isArray(rec.answers[3]) && rec.answers[3].includes(4)) {
+          alerts.push({
+            level: 'warn',
+            title: 'Rào cản tâm lý ngại hỏi trực tiếp',
+            desc: 'Không có câu hỏi nào về tương lai là "ngô nghê". Bạn có thể bắt đầu bằng việc gửi câu hỏi ẩn danh hoặc dùng Chatbot tra cứu nhanh.'
+          });
+        }
+        if (typeof rec.answers[2] === 'number' && rec.answers[2] <= 2) {
+          alerts.push({
+            level: 'warn',
+            title: 'Chưa rõ điểm mạnh & tính cách bản thân',
+            desc: 'Hãy ưu tiên làm các bài trắc nghiệm khám phá bản thân ngắn 3–5 phút và ghi chú lại những môn học/hoạt động khiến bạn hứng thú nhất.'
+          });
+        }
+      } else if (rec.grade === 11) {
+        if (rec.answers[1] >= 1) {
+          alerts.push({
+            level: 'warn',
+            title: 'Còn mơ hồ về thực tế công việc sau khi ra trường',
+            desc: 'Hãy tìm đọc chuyên mục “Một ngày làm nghề” và đặt câu hỏi ẩn danh cho cựu học sinh PTDTNT Đăk Glei đang học/làm đúng ngành bạn quan tâm.'
+          });
+        }
+        if (rec.answers[2] >= 2) {
+          alerts.push({
+            level: 'info',
+            title: 'Nên mở rộng góc nhìn ngoài con đường Đại học',
+            desc: 'Bên cạnh Đại học, lộ trình Cao đẳng/Trung cấp nghề miễn học phí cho học sinh DTTS hoặc khởi nghiệp gắn với thế mạnh địa phương cũng có đầu ra rất tốt.'
+          });
+        }
+        if (rec.answers[4] === 3) {
+          alerts.push({
+            level: 'danger',
+            title: 'Thói quen giữ thắc mắc trong lòng vì ngại hỏi',
+            desc: 'Việc không hỏi sớm dễ dẫn đến thiếu thông tin quan trọng trước khi lên lớp 12. Hãy tận dụng góc hỏi – đáp ẩn danh với Mentor cựu học sinh.'
+          });
+        }
+        if (Array.isArray(rec.answers[3]) && rec.answers[3].includes(2)) {
+          alerts.push({
+            level: 'info',
+            title: 'Đừng để nỗi lo kinh tế cản trở việc tìm hiểu ngành thích',
+            desc: 'Có rất nhiều chính sách hỗ trợ riêng cho học sinh DTTS (miễn giảm học phí, cử tuyển, dự bị ĐH, học bổng, ngành Sư phạm/CA-QĐ miễn học phí).'
+          });
+        }
+      } else if (rec.grade === 12) {
+        if (rec.answers[0] >= 2) {
+          alerts.push({
+            level: 'danger',
+            title: 'Cần sớm khoanh vùng kế hoạch sau tốt nghiệp',
+            desc: 'Hãy đối chiếu ngay điểm thi thử hiện tại với bộ lọc ngành/trường vừa sức và trao đổi thêm với thầy cô chủ nhiệm để tránh rối lúc chốt nguyện vọng.'
+          });
+        }
+        if (rec.answers[3] >= 1 && rec.answers[3] !== 3) {
+          alerts.push({
+            level: 'warn',
+            title: 'Chưa nắm rõ chính sách DTTS & bài toán tài chính',
+            desc: 'Hãy tra cứu ngay điều kiện miễn giảm học phí, chế độ cử tuyển, dự bị Đại học, trợ cấp học nghề và học bổng dành cho học sinh DTTS để giảm gánh nặng cho gia đình.'
+          });
+        }
+        if (rec.answers[5] >= 1) {
+          alerts.push({
+            level: 'warn',
+            title: 'Chưa chuẩn bị kỹ “Phương án B” (dự phòng)',
+            desc: 'Đặt toàn bộ kỳ vọng vào NV1 dễ tạo áp lực tâm lý lớn. Hãy lên sẵn phương án B gồm trường điểm thấp hơn, hệ dự bị ĐH hoặc Cao đẳng/học nghề uy tín.'
+          });
+        }
+        if (rec.answers[7] === 3) {
+          alerts.push({
+            level: 'danger',
+            title: 'Ngại chia sẻ vướng mắc và hoàn cảnh riêng',
+            desc: 'Bạn không phải tự gánh áp lực mùa thi một mình — hãy tận dụng Hộp thư hỏi – đáp ẩn danh hoặc Chatbot tra cứu để được giải đáp kịp thời.'
+          });
+        }
+      }
+
+      if (alerts.length === 0) {
+        alerts.push({
+          level: 'ok',
+          title: 'Tâm thế chủ động hướng nghiệp rất tích cực',
+          desc: 'Các lựa chọn của bạn cho thấy sự chủ động tốt trong việc tìm hiểu bản thân, thông tin ngành nghề và kế hoạch học tập.'
+        });
+      }
+
+      const roadmaps = {
+        10: [
+          'Đối chiếu tổ hợp môn lớp 10 đang học với bản đồ các khối xét tuyển và 2–3 ngành nghề gợi ý bên dưới.',
+          'Duy trì thói quen 5 phút mỗi tuần xem video ngắn, infographic hoặc bài chia sẻ của cựu học sinh Đăk Glei.',
+          'Ghi chú lại 2–3 điểm mạnh của bản thân và mạnh dạn đặt câu hỏi (có thể ẩn danh) khi thấy tò mò về một nghề.'
+        ],
+        11: [
+          'Khoanh vùng 2–3 ngành mục tiêu, tìm hiểu kỹ “một ngày làm việc thực tế”, học phí và nhu cầu tuyển dụng tại Quảng Ngãi & miền Trung – Tây Nguyên.',
+          'Tìm hiểu thêm ít nhất 1 lộ trình song song (Cao đẳng/Trung cấp nghề miễn học phí DTTS hoặc ngành gắn với thế mạnh địa phương).',
+          'Chủ động đặt 1–2 câu hỏi cho anh/chị cựu học sinh PTDTNT Đăk Glei hoặc thầy cô để kiểm chứng thực tế trước khi lên lớp 12.'
+        ],
+        12: [
+          'Tổng hợp điểm chuẩn 3 năm gần nhất và lập danh sách nguyện vọng có đủ Phương án A (mục tiêu) và Phương án B (an toàn / dự bị ĐH / Cao đẳng nghề).',
+          'Tra cứu đầy đủ chính sách ưu tiên DTTS, chế độ miễn giảm học phí, học bổng chính thống và trao đổi thẳng thắn bài toán tài chính với bố mẹ.',
+          'Tạo Checklist các mốc thời gian, giấy tờ hồ sơ tuyển sinh (ưu tiên đối tượng/khu vực) để không bỏ sót thủ tục quan trọng.'
+        ]
+      };
+
+      const openIdx = qs.length - 1;
+      const openText = String(rec.answers[openIdx] || '').toLowerCase();
+      const userInterests = rec.interests || [];
+      const hasInterests = userInterests.length > 0;
+
+      const k11Clusters = (rec.grade === 11 && Array.isArray(rec.answers[5])) ? rec.answers[5] : [];
+      const prefersVocational =
+        (rec.grade === 11 && k11Clusters.includes(4)) ||
+        (rec.grade === 12 && Array.isArray(rec.answers[6]) && !rec.answers[6].includes(3));
+
+      const scoredCareers = CAREERS_DB.map((c) => {
+        let score = hasInterests ? 42 : 48;
+        userInterests.forEach((intId, idx) => {
+          if (c.interests.includes(intId)) {
+            score += idx === 0 ? 22 : 14;
+          }
+        });
+        if (c.subjects.includes(rec.subjectGroup)) {
+          score += hasInterests ? 15 : 28;
+        }
+        if (openText && c.keywords.some((kw) => openText.includes(kw))) {
+          score += 20;
+        }
+        if (k11Clusters.includes(0) && ['teacher_edtech', 'medicine_clinical', 'police_military'].includes(c.id)) score += 16;
+        if (k11Clusters.includes(1) && ['sw_ai', 'mechatronics'].includes(c.id)) score += 16;
+        if (k11Clusters.includes(2) && ['agro_herb', 'tourism_community'].includes(c.id)) score += 18;
+        if (k11Clusters.includes(3) && ['digital_marketing', 'digital_media', 'logistics', 'fintech_accounting'].includes(c.id)) score += 15;
+        if (prefersVocational && c.pathways.some((p) => p.includes('Cao đẳng') || p.includes('Trung cấp'))) score += 10;
+
+        if (rec.grade === 12 && Array.isArray(rec.answers[4]) && (rec.answers[4].includes(1) || rec.answers[4].includes(2))) {
+          if (['teacher_edtech', 'police_military', 'vocational_fast', 'medicine_clinical'].includes(c.id)) score += 8;
+        }
+
+        const matchPct = Math.min(98, Math.max(54, score));
+        return { ...c, matchPct };
+      }).sort((a, b) => b.matchPct - a.matchPct);
+
+      return {
+        overallScore,
+        tier,
+        tierLabel,
+        tierSummary,
+        alerts,
+        roadmap: roadmaps[rec.grade] || roadmaps[10],
+        topCareers: scoredCareers.slice(0, 4)
+      };
+    }
+
+    // =========================================================================
+    // 3. STATE, CONFIG SYNC (/api/config + Google Sheets) & DUAL SUBMISSION
+    // =========================================================================
+    function safeStorageGet(key) {
+      try { return localStorage.getItem(key); } catch (e) { return null; }
+    }
+    function safeStorageSet(key, val) {
+      try { localStorage.setItem(key, val); } catch (e) {}
+    }
+
+    let publicConfig = JSON.parse(JSON.stringify(DEFAULT_PUBLIC_CONFIG));
+    let sheetApiUrl = '';
+    let myResult = null;
+    let currentTab = 'survey';
+    let selectedGrade = 10;
+    let selectedInterests = [];
+
+    function resolveSheetApiUrl() {
+      const params = new URLSearchParams(window.location.search);
+      const fromQuery = params.get('api');
+      return (fromQuery || DEFAULT_SHEET_API_URL || '').trim();
+    }
+
+    function applyAdminConfigObject(cfg) {
+      if (!cfg || typeof cfg !== 'object') return;
+      if (cfg.heroBadge) publicConfig.heroBadge = cfg.heroBadge;
+      if (cfg.heroTitle) publicConfig.heroTitle = cfg.heroTitle;
+      if (cfg.heroSubtitle) publicConfig.heroSubtitle = cfg.heroSubtitle;
+      if (typeof cfg.surveyOpen === 'boolean') publicConfig.surveyOpen = cfg.surveyOpen;
+      if (cfg.closedMessage) publicConfig.closedMessage = cfg.closedMessage;
+      if (typeof cfg.showInterests === 'boolean') publicConfig.showInterests = cfg.showInterests;
+
+      if (Array.isArray(cfg.interestGroups) && cfg.interestGroups.length > 0) {
+        activeInterestGroups = cfg.interestGroups;
+      }
+
+      if (cfg.introByGrade && typeof cfg.introByGrade === 'object') {
+        [10, 11, 12].forEach((g) => {
+          if (cfg.introByGrade[g]) GRADE_META[g].intro = cfg.introByGrade[g];
+        });
+      }
+
+      // Chỉ đồng bộ bộ câu hỏi từ /admin khi cấu hình đã có định dạng kiểu Google Forms (chứa type mới)
+      // để tránh bộ câu hỏi trắc nghiệm cũ ghi đè nhầm bộ 36 câu chuẩn Đăk Glei
+      if (cfg.questionsByGrade && typeof cfg.questionsByGrade === 'object') {
+        const hasGoogleFormTypes = [10, 11, 12].some((g) =>
+          Array.isArray(cfg.questionsByGrade[g]) &&
+          cfg.questionsByGrade[g].some((q) => ['multiple', 'multi', 'scale', 'likert', 'matrix', 'text'].includes(q?.type))
+        );
+        if (hasGoogleFormTypes) {
+          [10, 11, 12].forEach((g) => {
+            if (Array.isArray(cfg.questionsByGrade[g]) && cfg.questionsByGrade[g].length > 0) {
+              activeQuestionsByGrade[g] = cfg.questionsByGrade[g].map(normalizeIncomingQuestion).filter(Boolean);
+            }
+          });
+        }
+      }
+    }
+
+    function applyPublicConfig() {
+      const isOpen = publicConfig.surveyOpen !== false;
+      document.getElementById('surveyClosedNotice').classList.toggle('hidden', isOpen);
+      document.getElementById('surveyActiveArea').classList.toggle('hidden', !isOpen);
+      document.getElementById('surveyClosedMessage').textContent = publicConfig.closedMessage || DEFAULT_PUBLIC_CONFIG.closedMessage;
+
+      if (publicConfig.heroBadge) document.getElementById('heroBadgeText').textContent = publicConfig.heroBadge;
+      if (publicConfig.heroTitle) document.getElementById('heroTitleText').textContent = publicConfig.heroTitle;
+      if (publicConfig.heroSubtitle) document.getElementById('heroSubtitleText').textContent = publicConfig.heroSubtitle;
+
+      [10, 11, 12].forEach((g) => {
+        const count = getQuestionsForGrade(g).length;
+        GRADE_META[g].totalCount = count;
+        const badgeEl = document.getElementById(`gradeCardCount${g}`);
+        if (badgeEl) badgeEl.textContent = `Khối ${g} · ${count} câu`;
+      });
+
+    }
+
+    async function syncConfigFromBackend() {
+      let loadedFromApi = false;
+      // 1. Ưu tiên đọc cấu hình trực tiếp từ Cloudflare Worker (/api/config) do /admin lưu
+      try {
+        const res = await fetch(`${CONFIG_API_URL}?t=${Date.now()}`, { cache: 'no-store' });
+        if (res.ok) {
+          const json = await res.json();
+          if (json && json.status === 'ok' && json.config) {
+            applyAdminConfigObject(json.config);
+            loadedFromApi = true;
+          }
+        }
+      } catch (e) {}
+
+      // 2. Fallback localStorage cùng trình duyệt với /admin khi test cục bộ
+      if (!loadedFromApi) {
+        try {
+          const localAdminRaw = safeStorageGet(ADMIN_LOCAL_CONFIG_KEY);
+          if (localAdminRaw) applyAdminConfigObject(JSON.parse(localAdminRaw));
+        } catch (e) {}
+      }
+
+      // 3. Đồng bộ trạng thái mở/đóng từ Google Sheets nếu có
+      if (!loadedFromApi && sheetApiUrl) {
+        try {
+          const sep = sheetApiUrl.includes('?') ? '&' : '?';
+          const res = await fetch(`${sheetApiUrl}${sep}action=getConfig`);
+          const json = await res.json();
+          if (json && json.status === 'ok' && json.config) {
+            if (typeof json.config.surveyOpen === 'boolean') publicConfig.surveyOpen = json.config.surveyOpen;
+            if (json.config.closedMessage) publicConfig.closedMessage = json.config.closedMessage;
+            safeStorageSet(PUBLIC_CONFIG_KEY, JSON.stringify(publicConfig));
+          }
+        } catch (e) {}
+      }
+
+      applyPublicConfig();
+      selectGrade(selectedGrade);
+    }
+
+    function loadMyResult() {
+      try {
+        const raw = safeStorageGet(MY_RESULT_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && Array.isArray(parsed.answers) && parsed.answers.length === getQuestionsForGrade(parsed.grade).length) {
+            parsed.analysis = evaluateSubmission(parsed);
+            myResult = parsed;
+            document.getElementById('resultReadyDot').classList.remove('hidden');
+          }
+        }
+      } catch (e) {
+        console.error('Không thể đọc kết quả cá nhân:', e);
+      }
+    }
+
+    function saveMyResult(rec) {
+      myResult = rec;
+      try {
+        const { analysis, ...compact } = rec;
+        safeStorageSet(MY_RESULT_KEY, JSON.stringify(compact));
+      } catch (e) {
+        console.error('Không thể lưu kết quả cá nhân:', e);
+      }
+      document.getElementById('resultReadyDot').classList.remove('hidden');
+    }
+
+    async function sendResultToBackendAndSheet(rec) {
+      if (new URLSearchParams(window.location.search).get('dryRun') === '1') return false;
+      const qs = getQuestionsForGrade(rec.grade);
+      const answersReadable = qs.map((qObj, qIdx) => formatAnswerReadable(qObj, rec.answers[qIdx]));
+      const interestsReadable = (rec.interests || []).map((id) => activeInterestGroups.find((x) => x.id === id)?.label || id);
+      const openAnswer = String(rec.answers[qs.length - 1] || '').trim();
+
+      // Chuẩn hóa chỉ số likert (1..5 -> 0..4) khi gửi lên /api/submissions để biểu đồ /admin thống kê khớp 100%
+      const adminAnswers = qs.map((qObj, qIdx) => {
+        const val = rec.answers[qIdx];
+        if (qObj.type === 'likert' && typeof val === 'number') return val - 1;
+        return val;
+      });
+
+      const { analysis, ...rawRecord } = rec;
+      const adminPayload = {
+        id: rec.id,
+        timestamp: rec.timestamp,
+        grade: rec.grade,
+        className: `Khối ${rec.grade}`,
+        name: 'Ẩn danh',
+        gender: rec.gender || 'Khác / Không muốn nêu cụ thể',
+        subjectGroup: rec.subjectGroup,
+        interestsReadable,
+        overallScore: analysis.overallScore,
+        tier: analysis.tier,
+        tierLabel: analysis.tierLabel,
+        topCareers: [],
+        topCareer: '',
+        answers: adminAnswers,
+        answersReadable,
+        extraNote: openAnswer,
+        rawRecord
+      };
+
+      // 1. Gửi lên Cloudflare Worker (/api/submissions) để hiển thị ngay trong tab Hồ sơ & Thống kê của /admin
+      try {
+        await fetch(SUBMISSIONS_API_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(adminPayload)
+        });
+      } catch (e) {}
+
+      // 2. Gửi song song lên Google Sheets (nếu có cấu hình)
+      if (!sheetApiUrl) return true;
+      try {
+        await fetch(sheetApiUrl, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(adminPayload)
+        });
+        return true;
+      } catch (err) {
+        try {
+          await fetch(sheetApiUrl, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify(adminPayload)
+          });
+          return true;
+        } catch (err2) {
+          return false;
+        }
+      }
+    }
+
+    // =========================================================================
+    // 4. NAVIGATION & TOAST HELPERS
+    // =========================================================================
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('opacity-0', 'translate-y-3');
+      el.classList.add('opacity-100', 'translate-y-0');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.remove('opacity-100', 'translate-y-0');
+        el.classList.add('opacity-0', 'translate-y-3');
+      }, 3000);
+    }
+
+    function switchTab(tabName) {
+      currentTab = tabName;
+      document.querySelectorAll('.tab-panel').forEach((panel) => {
+        panel.classList.toggle('hidden', panel.id !== `tab-${tabName}`);
+      });
+      document.querySelectorAll('.nav-tab').forEach((btn) => {
+        const active = btn.dataset.tab === tabName;
+        btn.className = active
+          ? 'nav-tab shrink-0 px-4 py-1.5 rounded-lg text-xs sm:text-[13px] font-semibold transition-all flex items-center gap-1.5 bg-white text-navy shadow-xs'
+          : 'nav-tab shrink-0 px-4 py-1.5 rounded-lg text-xs sm:text-[13px] font-medium transition-all flex items-center gap-1.5 text-slate-500 hover:text-slate-800';
+      });
+      if (tabName === 'analysis') renderAnalysisTab();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // =========================================================================
+    // 5. TAB 1: SURVEY RENDERING (5 QUESTION TYPES) & PROGRESS TRACKING
+    // =========================================================================
+    function launchConfetti() {
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const canvas = document.createElement('canvas');
+      canvas.className = 'fixed inset-0 z-[60] pointer-events-none no-print';
+      canvas.style.width = '100vw';
+      canvas.style.height = '100vh';
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      document.body.appendChild(canvas);
+
+      const ctx = canvas.getContext('2d');
+      const colors = ['#3B82F6', '#6366F1', '#8B5CF6', '#10B981', '#F59E0B', '#EC4899', '#06B6D4'];
+      const pieces = Array.from({ length: 90 }, () => ({
+        x: canvas.width * (0.2 + Math.random() * 0.6),
+        y: canvas.height * 0.25 + (Math.random() - 0.5) * 60,
+        vx: (Math.random() - 0.5) * 14,
+        vy: -6 - Math.random() * 10,
+        size: 5 + Math.random() * 6,
+        color: colors[Math.floor(Math.random() * colors.length)],
+        rot: Math.random() * Math.PI * 2,
+        vRot: (Math.random() - 0.5) * 0.25,
+        shape: Math.random() > 0.35 ? 'rect' : 'circle',
+        alpha: 1
+      }));
+
+      const start = performance.now();
+      function frame(now) {
+        const elapsed = now - start;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        let alive = false;
+        pieces.forEach((p) => {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.32;
+          p.vx *= 0.99;
+          p.rot += p.vRot;
+          if (elapsed > 1400) p.alpha = Math.max(0, p.alpha - 0.025);
+          if (p.alpha > 0.02 && p.y < canvas.height + 30) alive = true;
+
+          ctx.save();
+          ctx.globalAlpha = p.alpha;
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.rot);
+          ctx.fillStyle = p.color;
+          if (p.shape === 'rect') {
+            ctx.fillRect(-p.size / 2, -p.size * 0.35, p.size, p.size * 0.7);
+          } else {
+            ctx.beginPath();
+            ctx.arc(0, 0, p.size * 0.42, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          ctx.restore();
+        });
+        if (alive && elapsed < 2900) {
+          requestAnimationFrame(frame);
+        } else {
+          canvas.remove();
+        }
+      }
+      requestAnimationFrame(frame);
+    }
+
+    function animateScoreGauge(targetPct, tier) {
+      const scoreEl = document.getElementById('repOverallScore');
+      const scoreRing = document.getElementById('repScoreRing');
+      const circumference = 213.63;
+      const strokeColor = tier === 'high' ? '#10B981' : tier === 'mid' ? '#F59E0B' : '#F43F5E';
+
+      if (scoreRing) {
+        scoreRing.style.transition = 'none';
+        scoreRing.style.strokeDashoffset = circumference;
+        scoreRing.style.stroke = strokeColor;
+        void scoreRing.getBoundingClientRect();
+        requestAnimationFrame(() => {
+          scoreRing.style.transition = 'stroke-dashoffset 1s cubic-bezier(0.22, 1, 0.36, 1), stroke 0.3s ease';
+          scoreRing.style.strokeDashoffset = circumference * (1 - targetPct / 100);
+        });
+      }
+
+      if (scoreEl) {
+        const duration = 900;
+        const start = performance.now();
+        function tick(now) {
+          const progress = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          scoreEl.textContent = `${Math.round(targetPct * eased)}%`;
+          if (progress < 1) requestAnimationFrame(tick);
+          else scoreEl.textContent = `${targetPct}%`;
+        }
+        requestAnimationFrame(tick);
+      }
+    }
+
+    function selectGrade(grade) {
+      selectedGrade = grade;
+      const meta = GRADE_META[grade];
+      const qs = getQuestionsForGrade(grade);
+      const totalCount = qs.length;
+      const reqCount = qs.filter((q) => q.required).length;
+      const optCount = totalCount - reqCount;
+
+      const pill = document.getElementById('surveyGradePill');
+      pill.textContent = `${meta.label} · ${totalCount} câu`;
+      pill.className = `text-xs font-bold px-3.5 py-1 rounded-full border pop-bounce ${meta.pill}`;
+
+      document.getElementById('heroTimePill').textContent = meta.timeText;
+
+      const heroCard = document.getElementById('surveyHeroCard');
+      if (heroCard) {
+        heroCard.className = `hero-animated relative overflow-hidden rounded-3xl bg-gradient-to-br ${meta.heroGrad} text-white p-7 sm:p-9 shadow-lg shadow-indigo-950/15 transition-all duration-500`;
+      }
+
+      const introCard = document.getElementById('gradeIntroCard');
+      introCard.className = `rounded-3xl border-l-4 ${meta.introBoxClass} px-6 py-5 shadow-xs transition-all`;
+      const introTitle = document.getElementById('gradeIntroTitle');
+      introTitle.className = `text-xs font-extrabold uppercase tracking-wider ${meta.introTitleClass}`;
+      introTitle.textContent = `${meta.partTitle} (${totalCount} câu)`;
+      document.getElementById('gradeIntroText').textContent = meta.intro;
+
+      const audPill = document.getElementById('targetAudiencePill');
+      audPill.textContent = `Đối tượng: Học sinh ${meta.label}`;
+      audPill.className = `text-xs font-bold px-3 py-1 rounded-full ${meta.badge}`;
+
+      document.getElementById('questionsSectionMeta').textContent =
+        `${totalCount} câu hỏi khảo sát ${meta.label} (${reqCount} câu bắt buộc${optCount > 0 ? ` · ${optCount} câu tự chọn` : ''})`;
+
+      document.getElementById('progressLabel').textContent = `Tiến độ ${meta.label}`;
+      const bar = document.getElementById('surveyProgressBar');
+      bar.className = `progress-sheen h-full bg-gradient-to-r ${meta.barGrad} rounded-full transition-all duration-500 ease-out`;
+
+      document.querySelectorAll('.grade-card').forEach((card) => {
+        const g = Number(card.dataset.grade);
+        const check = card.querySelector('.grade-check');
+        if (g === grade) {
+          card.className = `grade-card card-lift text-left p-5 rounded-2xl border transition-all ${GRADE_META[g].ring}`;
+          if (check) { check.classList.remove('hidden'); check.classList.add('flex', 'pop-bounce'); }
+        } else {
+          card.className = 'grade-card card-lift text-left p-5 rounded-2xl border border-slate-200/85 hover:border-slate-300 bg-white transition-all';
+          if (check) { check.classList.add('hidden'); check.classList.remove('flex', 'pop-bounce'); }
+        }
+      });
+
+      renderSurveyQuestions();
+      updateSurveyProgress();
+    }
+
+    function renderInterestChips() {
+      const container = document.getElementById('interestChipsContainer');
+      if (!container) return;
+      const counter = document.getElementById('interestCounter');
+      if (counter) counter.textContent = `${selectedInterests.length} / 3`;
+
+      container.innerHTML = activeInterestGroups.map((grp) => {
+        const active = selectedInterests.includes(grp.id);
+        return `
+          <button type="button" data-interest="${escapeHtml(grp.id)}" class="interest-chip text-left px-3 py-2.5 rounded-xl border transition-all duration-200 flex items-center gap-2.5 active:scale-[0.98] ${active ? 'border-indigo-500 bg-indigo-50/80 ring-2 ring-indigo-500/15 shadow-xs opt-selected-anim' : 'border-slate-200/85 hover:border-indigo-300 hover:bg-slate-50/70 bg-white'}">
+            <span class="group-icon-wiggle text-base leading-none shrink-0">${escapeHtml(grp.icon || '✨')}</span>
+            <div class="min-w-0 flex-1">
+              <div class="text-xs font-bold text-slate-800 truncate">${escapeHtml(grp.label)}</div>
+              <div class="text-[11px] text-slate-400 truncate">${escapeHtml(grp.desc || '')}</div>
+            </div>
+            ${active ? '<span class="pop-bounce w-4 h-4 rounded-full bg-indigo-600 text-white text-[10px] font-bold flex items-center justify-center shrink-0">✓</span>' : ''}
+          </button>
+        `;
+      }).join('');
+
+      container.querySelectorAll('.interest-chip').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.interest;
+          const idx = selectedInterests.indexOf(id);
+          if (idx >= 0) {
+            selectedInterests.splice(idx, 1);
+          } else {
+            if (selectedInterests.length >= 3) {
+              showToast('Bạn chỉ nên chọn tối đa 3 nhóm sở thích!');
+              return;
+            }
+            selectedInterests.push(id);
+          }
+            });
+      });
+    }
+
+    function renderQuestionBody(item, idx) {
+      if (item.type === 'single') {
+        return `
+          <div class="space-y-2.5 pl-0 sm:pl-11">
+            ${item.opts.map((opt, optIdx) => `
+              <label class="sq-opt flex items-center gap-3.5 p-3.5 sm:p-4 rounded-2xl border border-slate-200/80 bg-white hover:border-indigo-300 hover:bg-indigo-50/40 cursor-pointer select-none">
+                <input type="radio" name="sq_${idx}" value="${optIdx}" class="sr-only" />
+                <span class="sq-letter w-7 h-7 rounded-xl bg-slate-100 text-slate-500 text-xs font-bold flex items-center justify-center shrink-0 transition-all duration-200">${LETTERS[optIdx] || optIdx + 1}</span>
+                <span class="text-sm sm:text-[15px] text-slate-700 leading-relaxed flex-1">${escapeHtml(opt.text)}</span>
+              </label>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      if (item.type === 'multi') {
+        const limitLabel = item.maxSelect > 0
+          ? `Chọn từ 1 đến tối đa <strong class="text-navy">${item.maxSelect} đáp án</strong>`
+          : `Có thể chọn nhiều đáp án phù hợp`;
+        const counterInit = item.maxSelect > 0 ? `0 / ${item.maxSelect}` : 'Đã chọn: 0';
+        return `
+          <div class="space-y-2.5 pl-0 sm:pl-11">
+            <div class="flex items-center justify-between text-xs text-slate-500 mb-1">
+              <span>${limitLabel}</span>
+              <span id="multi-count-${idx}" class="font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600">${counterInit}</span>
+            </div>
+            ${item.opts.map((opt, optIdx) => `
+              <label class="sq-opt sq-multi-opt flex items-center gap-3.5 p-3.5 sm:p-4 rounded-2xl border border-slate-200/80 bg-white hover:border-indigo-300 hover:bg-indigo-50/40 cursor-pointer select-none">
+                <input type="checkbox" name="sq_${idx}" value="${optIdx}" data-max="${item.maxSelect || 0}" class="sr-only" />
+                <span class="sq-check-box w-6 h-6 rounded-lg border-2 border-slate-300 bg-white text-white text-xs font-bold flex items-center justify-center shrink-0 transition-all duration-200"></span>
+                <span class="text-sm sm:text-[15px] text-slate-700 leading-relaxed flex-1">${escapeHtml(opt.text)}</span>
+              </label>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      if (item.type === 'likert') {
+        return `
+          <div class="pl-0 sm:pl-11">
+            <div class="grid grid-cols-5 gap-2 sm:gap-3">
+              ${[1, 2, 3, 4, 5].map((val) => `
+                <label class="likert-opt flex flex-col items-center justify-start gap-1.5 p-3 sm:p-4 rounded-2xl border border-slate-200/85 bg-white hover:border-indigo-300 hover:bg-indigo-50/40 cursor-pointer transition-all select-none text-center">
+                  <input type="radio" name="sq_${idx}" value="${val}" class="sr-only" />
+                  <span class="likert-num w-9 h-9 rounded-full bg-slate-100 text-slate-700 text-sm font-extrabold flex items-center justify-center transition-all">${val}</span>
+                  <span class="text-[10.5px] sm:text-xs font-medium text-slate-500 leading-tight min-h-[26px] flex items-center">${escapeHtml(item.scaleLabels?.[val] || '')}</span>
+                </label>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      if (item.type === 'matrix') {
+        const cols = item.columns || ['Không cần', 'Bình thường', 'Rất cần thiết'];
+        return `
+          <div class="pl-0 sm:pl-2">
+            <!-- Desktop Header Row -->
+            <div class="hidden sm:grid sm:grid-cols-12 gap-2 px-4 py-2.5 rounded-t-2xl bg-slate-100/90 border border-slate-200/80 text-xs font-bold text-slate-600">
+              <div class="col-span-6">Tính năng / Công cụ dự kiến trên Website</div>
+              <div class="col-span-6 grid gap-2" style="grid-template-columns: repeat(${cols.length}, minmax(0, 1fr));">
+                ${cols.map((col) => `<div class="text-center">${escapeHtml(col)}</div>`).join('')}
+              </div>
+            </div>
+            <div class="divide-y divide-slate-200/80 border border-slate-200/80 sm:border-t-0 rounded-2xl sm:rounded-t-none overflow-hidden bg-white">
+              ${item.rows.map((row, rIdx) => `
+                <div id="matrix-row-${idx}-${rIdx}" class="matrix-row grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-2 items-center p-4 transition-colors">
+                  <div class="sm:col-span-6 text-xs sm:text-[13.5px] text-slate-700 leading-relaxed">
+                    <span class="font-bold text-navy">${escapeHtml(row.title)}</span> ${escapeHtml(row.desc || '')}
+                  </div>
+                  <div class="sm:col-span-6 grid gap-2" style="grid-template-columns: repeat(${cols.length}, minmax(0, 1fr));">
+                    ${cols.map((col, cIdx) => `
+                      <label class="matrix-cell flex flex-col sm:flex-row items-center justify-center gap-1.5 px-2.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50/50 hover:border-indigo-300 hover:bg-indigo-50/50 cursor-pointer transition-all select-none text-center">
+                        <input type="radio" name="sq_${idx}_r_${rIdx}" value="${cIdx}" class="accent-indigo-600 w-4 h-4 shrink-0" />
+                        <span class="text-[11px] sm:hidden font-semibold text-slate-600 leading-tight">${escapeHtml(col)}</span>
+                      </label>
+                    `).join('')}
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      if (item.type === 'text') {
+        return `
+          <div class="pl-0 sm:pl-11">
+            <textarea id="sq-text-${idx}" name="sq_${idx}" rows="3" placeholder="${escapeHtml(item.placeholder || 'Nhập câu trả lời của bạn...')}" class="w-full px-4 py-3 rounded-2xl border border-slate-200 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition-all bg-white"></textarea>
+          </div>
+        `;
+      }
+
+      return '';
+    }
+
+    function markCardDone(card, isDone) {
+      const donePill = card.querySelector('.sq-done-pill');
+      if (isDone) {
+        card.classList.remove('border-rose-300', 'ring-2', 'ring-rose-100');
+        card.classList.add('border-indigo-200/80');
+        const err = card.querySelector('.sq-err');
+        if (err) err.classList.add('hidden');
+        if (donePill) {
+          donePill.classList.remove('hidden');
+          donePill.classList.remove('pop-bounce');
+          void donePill.offsetWidth;
+          donePill.classList.add('pop-bounce');
+        }
+      } else {
+        card.classList.remove('border-indigo-200/80');
+        if (donePill) donePill.classList.add('hidden');
+      }
+    }
+
+    function renderSurveyQuestions() {
+      const container = document.getElementById('questionsContainer');
+      const questions = getQuestionsForGrade(selectedGrade);
+      const meta = GRADE_META[selectedGrade];
+
+      container.innerHTML = questions.map((item, idx) => `
+        <div id="sq-card-${idx}" class="soft-card rounded-3xl p-6 sm:p-7 transition-all animate-fade-up" style="animation-delay: ${Math.min(idx * 35, 350)}ms">
+          <div class="flex items-start justify-between gap-3 mb-5">
+            <div class="flex items-start gap-3.5">
+              <span class="shrink-0 w-8 h-8 rounded-xl ${meta.badge} font-bold text-xs flex items-center justify-center mt-0.5">${idx + 1}</span>
+              <div>
+                <p class="text-[15.5px] sm:text-base font-bold text-slate-800 leading-relaxed">
+                  Câu ${idx + 1}. ${escapeHtml(item.q)}
+                </p>
+                <span class="inline-block mt-1 text-xs font-medium italic ${item.required ? 'text-indigo-600' : 'text-slate-400'}">(${escapeHtml(item.hint)})</span>
+              </div>
+            </div>
+            <span class="sq-done-pill hidden shrink-0 text-[11px] font-bold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-700 pop-bounce">✓ Xong</span>
+          </div>
+          ${renderQuestionBody(item, idx)}
+          <p class="sq-err hidden text-xs font-semibold text-rose-600 mt-3.5 sm:pl-11">Bạn vui lòng hoàn thành câu hỏi này trước khi nộp nhé.</p>
+        </div>
+      `).join('');
+
+      questions.forEach((item, idx) => {
+        const card = document.getElementById(`sq-card-${idx}`);
+
+        if (item.type === 'single') {
+          card.querySelectorAll(`input[name="sq_${idx}"]`).forEach((radio) => {
+            radio.addEventListener('change', (e) => {
+              markCardDone(card, true);
+              card.querySelectorAll('.sq-opt').forEach((lbl) => {
+                lbl.classList.remove('border-indigo-500', 'bg-indigo-50/75', 'ring-2', 'ring-indigo-500/15', 'opt-selected-anim', 'shadow-xs');
+                lbl.classList.add('border-slate-200/80', 'bg-white');
+                const badge = lbl.querySelector('.sq-letter');
+                badge.classList.remove('bg-indigo-600', 'text-white', 'pop-bounce');
+                badge.classList.add('bg-slate-100', 'text-slate-500');
+              });
+              const activeLbl = e.target.closest('.sq-opt');
+              if (activeLbl) {
+                activeLbl.classList.remove('border-slate-200/80', 'bg-white');
+                activeLbl.classList.add('border-indigo-500', 'bg-indigo-50/75', 'ring-2', 'ring-indigo-500/15', 'opt-selected-anim', 'shadow-xs');
+                const badge = activeLbl.querySelector('.sq-letter');
+                badge.classList.remove('bg-slate-100', 'text-slate-500');
+                badge.classList.add('bg-indigo-600', 'text-white', 'pop-bounce');
+              }
+              updateSurveyProgress();
+            });
+          });
+        } else if (item.type === 'multi') {
+          const checkboxes = card.querySelectorAll(`input[name="sq_${idx}"]`);
+          const counterEl = document.getElementById(`multi-count-${idx}`);
+          checkboxes.forEach((cb) => {
+            cb.addEventListener('change', () => {
+              const checked = Array.from(checkboxes).filter((c) => c.checked);
+              if (item.maxSelect > 0 && checked.length > item.maxSelect) {
+                cb.checked = false;
+                showToast(`Câu ${idx + 1} chỉ được chọn tối đa ${item.maxSelect} đáp án!`);
+                return;
+              }
+              checkboxes.forEach((c) => {
+                const lbl = c.closest('.sq-multi-opt');
+                const box = lbl.querySelector('.sq-check-box');
+                if (c.checked) {
+                  lbl.classList.remove('border-slate-200/80', 'bg-white');
+                  lbl.classList.add('border-indigo-500', 'bg-indigo-50/75', 'ring-2', 'ring-indigo-500/15', 'shadow-xs');
+                  box.classList.remove('border-slate-300', 'bg-white');
+                  box.classList.add('border-indigo-600', 'bg-indigo-600', 'pop-bounce');
+                  box.textContent = '✓';
+                } else {
+                  lbl.classList.remove('border-indigo-500', 'bg-indigo-50/75', 'ring-2', 'ring-indigo-500/15', 'shadow-xs');
+                  lbl.classList.add('border-slate-200/80', 'bg-white');
+                  box.classList.remove('border-indigo-600', 'bg-indigo-600', 'pop-bounce');
+                  box.classList.add('border-slate-300', 'bg-white');
+                  box.textContent = '';
+                }
+              });
+              const count = checked.length;
+              if (counterEl) {
+                counterEl.textContent = item.maxSelect > 0 ? `${count} / ${item.maxSelect}` : `Đã chọn: ${count}`;
+                counterEl.className = count > 0
+                  ? 'font-bold px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-700'
+                  : 'font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600';
+              }
+              markCardDone(card, count > 0);
+              updateSurveyProgress();
+            });
+          });
+        } else if (item.type === 'likert') {
+          card.querySelectorAll(`input[name="sq_${idx}"]`).forEach((radio) => {
+            radio.addEventListener('change', (e) => {
+              markCardDone(card, true);
+              card.querySelectorAll('.likert-opt').forEach((lbl) => {
+                lbl.classList.remove('border-indigo-500', 'bg-indigo-50/80', 'ring-2', 'ring-indigo-500/15', 'shadow-xs');
+                lbl.classList.add('border-slate-200/85', 'bg-white');
+                const num = lbl.querySelector('.likert-num');
+                num.classList.remove('bg-indigo-600', 'text-white', 'pop-bounce');
+                num.classList.add('bg-slate-100', 'text-slate-700');
+              });
+              const activeLbl = e.target.closest('.likert-opt');
+              if (activeLbl) {
+                activeLbl.classList.remove('border-slate-200/85', 'bg-white');
+                activeLbl.classList.add('border-indigo-500', 'bg-indigo-50/80', 'ring-2', 'ring-indigo-500/15', 'shadow-xs');
+                const num = activeLbl.querySelector('.likert-num');
+                num.classList.remove('bg-slate-100', 'text-slate-700');
+                num.classList.add('bg-indigo-600', 'text-white', 'pop-bounce');
+              }
+              updateSurveyProgress();
+            });
+          });
+        } else if (item.type === 'matrix') {
+          item.rows.forEach((_, rIdx) => {
+            const rowEl = document.getElementById(`matrix-row-${idx}-${rIdx}`);
+            rowEl.querySelectorAll(`input[name="sq_${idx}_r_${rIdx}"]`).forEach((radio) => {
+              radio.addEventListener('change', (e) => {
+                rowEl.classList.remove('bg-rose-50/60');
+                rowEl.querySelectorAll('.matrix-cell').forEach((cell) => {
+                  cell.classList.remove('border-indigo-500', 'bg-indigo-50/85', 'ring-1', 'ring-indigo-500/20');
+                  cell.classList.add('border-slate-200', 'bg-slate-50/50');
+                });
+                const activeCell = e.target.closest('.matrix-cell');
+                if (activeCell) {
+                  activeCell.classList.remove('border-slate-200', 'bg-slate-50/50');
+                  activeCell.classList.add('border-indigo-500', 'bg-indigo-50/85', 'ring-1', 'ring-indigo-500/20');
+                }
+                const allRowsDone = item.rows.every((__, rr) =>
+                  Boolean(document.querySelector(`input[name="sq_${idx}_r_${rr}"]:checked`))
+                );
+                markCardDone(card, allRowsDone);
+                updateSurveyProgress();
+              });
+            });
+          });
+        } else if (item.type === 'text') {
+          const ta = document.getElementById(`sq-text-${idx}`);
+          ta.addEventListener('input', () => {
+            markCardDone(card, ta.value.trim().length > 0);
+            updateSurveyProgress();
+          });
+        }
+      });
+    }
+
+    function isQuestionAnswered(item, idx) {
+      if (item.type === 'single' || item.type === 'likert') {
+        return Boolean(document.querySelector(`input[name="sq_${idx}"]:checked`));
+      }
+      if (item.type === 'multi') {
+        return document.querySelectorAll(`input[name="sq_${idx}"]:checked`).length > 0;
+      }
+      if (item.type === 'matrix') {
+        return item.rows.every((_, rIdx) =>
+          Boolean(document.querySelector(`input[name="sq_${idx}_r_${rIdx}"]:checked`))
+        );
+      }
+      if (item.type === 'text') {
+        const el = document.getElementById(`sq-text-${idx}`);
+        return Boolean(el && el.value.trim().length > 0);
+      }
+      return false;
+    }
+
+    function updateSurveyProgress() {
+      const questions = getQuestionsForGrade(selectedGrade);
+      const requiredQs = questions.map((q, idx) => ({ q, idx })).filter((x) => x.q.required);
+      const totalReq = requiredQs.length;
+      const answeredReq = requiredQs.filter((x) => isQuestionAnswered(x.q, x.idx)).length;
+      const pct = totalReq ? Math.round((answeredReq / totalReq) * 100) : 0;
+
+      document.getElementById('surveyProgressBar').style.width = `${pct}%`;
+      const pctEl = document.getElementById('surveyProgressText');
+      pctEl.textContent = `${answeredReq} / ${totalReq}`;
+      pctEl.className = answeredReq === totalReq
+        ? 'text-xs font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-700 whitespace-nowrap pop-bounce'
+        : 'text-xs font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-navy whitespace-nowrap transition-all';
+
+      const cheer = document.getElementById('progressCheer');
+      if (cheer) {
+        cheer.textContent = answeredReq === 0 ? 'Bắt đầu nhé ✨'
+          : pct < 50 ? 'Làm rất tốt 👍'
+          : pct < 90 ? 'Qua nửa chặng rồi 🔥'
+          : answeredReq < totalReq ? 'Còn 1 câu cuối!'
+          : 'Sẵn sàng xem kết quả 🎉';
+      }
+    }
+
+    function resetSurveyForm(silent = false) {
+      document.getElementById('surveyForm').reset();
+      document.querySelectorAll('.gender-opt').forEach((lbl) => {
+        lbl.classList.remove('border-indigo-500', 'bg-indigo-50/75', 'ring-2', 'ring-indigo-500/15');
+        lbl.classList.add('border-slate-200', 'bg-white');
+      });
+      document.getElementById('genderErr').classList.add('hidden');
+      selectedInterests = [];
+      renderSurveyQuestions();
+      updateSurveyProgress();
+      if (!silent) showToast('Đã đặt lại biểu mẫu khảo sát.');
+    }
+
+    // =========================================================================
+    // 6. TAB 2: PERSONAL ANALYSIS & CAREER RECOMMENDATIONS
+    // =========================================================================
+    function getClusterIcon(cluster) {
+      const map = {
+        'Công nghệ thông tin': '💻',
+        'Kỹ thuật & Công nghiệp': '⚙️',
+        'Nông lâm & Dược liệu địa phương': '🌿',
+        'Y tế & Sức khỏe': '🩺',
+        'Giáo dục & Đào tạo': '📚',
+        'An ninh & Quốc phòng': '🛡️',
+        'Du lịch & Dịch vụ': '🏔️',
+        'Thiết kế & Sáng tạo': '🎨',
+        'Báo chí & Truyền thông': '🎬',
+        'Kinh doanh & Marketing': '📣',
+        'Kinh doanh & Thương mại': '🚢',
+        'Tài chính & Kế toán': '💳',
+        'Pháp luật & Hành chính': '⚖️',
+        'Cao đẳng / Trung cấp nghề thực hành': '🔧'
+      };
+      return map[cluster] || '🎯';
+    }
+
+    function renderAnalysisTab() {
+      const emptyEl = document.getElementById('analysisEmptyState');
+      const contentEl = document.getElementById('analysisContent');
+
+      if (!myResult) {
+        emptyEl.classList.remove('hidden');
+        contentEl.classList.add('hidden');
+        return;
+      }
+
+      emptyEl.classList.add('hidden');
+      contentEl.classList.remove('hidden');
+
+      const rec = myResult;
+      const an = rec.analysis;
+      const gMeta = GRADE_META[rec.grade];
+      const qs = getQuestionsForGrade(rec.grade);
+
+      const gBadge = document.getElementById('repGradeBadge');
+      gBadge.textContent = `${gMeta.label} (${qs.length} câu)`;
+      gBadge.className = `text-xs font-semibold px-2.5 py-0.5 rounded-md ${gMeta.badge}`;
+
+      const tBadge = document.getElementById('repTierBadge');
+      tBadge.textContent = an.tierLabel;
+      tBadge.className = an.tier === 'high'
+        ? 'text-xs font-semibold px-2.5 py-0.5 rounded-md bg-emerald-50 text-emerald-700'
+        : an.tier === 'mid'
+          ? 'text-xs font-semibold px-2.5 py-0.5 rounded-md bg-amber-50 text-amber-700'
+          : 'text-xs font-semibold px-2.5 py-0.5 rounded-md bg-rose-50 text-rose-700';
+
+      document.getElementById('repTimestamp').textContent = rec.timestamp;
+      document.getElementById('repStudentHeader').textContent = `Học sinh ${gMeta.label} · Ẩn danh`;
+      document.getElementById('repInterestsList').innerHTML = `<span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100/80 text-slate-500">Giới tính: ${escapeHtml(rec.gender || 'Ẩn danh')}</span>`;
+
+      animateScoreGauge(an.overallScore, an.tier);
+      document.getElementById('repTierSummary').textContent = an.tierSummary;
+
+      document.getElementById('repAlertsContainer').innerHTML = an.alerts.map((al, idx) => {
+        const meta = al.level === 'danger'
+          ? { icon: '🚨', iconBg: 'bg-rose-100', cls: 'border-rose-200/80 bg-rose-50/55 text-rose-950' }
+          : al.level === 'warn'
+            ? { icon: '💡', iconBg: 'bg-amber-100', cls: 'border-amber-200/80 bg-amber-50/55 text-amber-950' }
+            : al.level === 'info'
+              ? { icon: 'ℹ️', iconBg: 'bg-blue-100', cls: 'border-blue-200/80 bg-blue-50/55 text-blue-950' }
+              : { icon: '✨', iconBg: 'bg-emerald-100', cls: 'border-emerald-200/80 bg-emerald-50/55 text-emerald-950' };
+        return `
+          <div class="p-4 rounded-2xl border ${meta.cls} flex items-start gap-3 animate-fade-up hover:-translate-y-0.5 transition-transform" style="animation-delay: ${220 + idx * 80}ms">
+            <span class="w-8 h-8 rounded-xl ${meta.iconBg} flex items-center justify-center text-base leading-none shrink-0">${meta.icon}</span>
+            <div class="min-w-0">
+              <div class="text-[13px] font-bold leading-snug">${escapeHtml(al.title)}</div>
+              <p class="text-xs mt-1 text-slate-600 leading-relaxed">${escapeHtml(al.desc)}</p>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('repRoadmapTitle').textContent = `3 bước nên làm tiếp theo (${gMeta.label})`;
+      document.getElementById('repRoadmapContainer').innerHTML = an.roadmap.map((step, i) => `
+        <label class="roadmap-item flex items-start gap-3 p-3.5 rounded-2xl bg-slate-50/80 hover:bg-indigo-50/60 border border-slate-200/70 cursor-pointer transition-all duration-200 hover:translate-x-1 animate-fade-up" style="animation-delay: ${260 + i * 85}ms">
+          <input type="checkbox" class="roadmap-check w-4 h-4 accent-indigo-600 rounded mt-1 shrink-0 cursor-pointer" />
+          <div class="min-w-0">
+            <span class="inline-block text-[10.5px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-indigo-100/80 text-indigo-700">Bước ${i + 1}</span>
+            <p class="roadmap-text text-xs sm:text-[13px] text-slate-700 leading-relaxed mt-1.5 transition-all">${escapeHtml(step)}</p>
+          </div>
+        </label>
+      `).join('');
+
+      document.querySelectorAll('.roadmap-check').forEach((chk) => {
+        chk.addEventListener('change', (e) => {
+          const item = e.target.closest('.roadmap-item');
+          const txt = item.querySelector('.roadmap-text');
+          txt.classList.toggle('line-through', e.target.checked);
+          txt.classList.toggle('text-slate-400', e.target.checked);
+          item.classList.toggle('bg-emerald-50/70', e.target.checked);
+          item.classList.toggle('border-emerald-300', e.target.checked);
+          if (e.target.checked) {
+            item.classList.remove('opt-selected-anim');
+            void item.offsetWidth;
+            item.classList.add('opt-selected-anim');
+            const allChecked = Array.from(document.querySelectorAll('.roadmap-check')).every((c) => c.checked);
+            if (allChecked) showToast('🎉 Tuyệt vời! Bạn đã sẵn sàng hành động theo cả 3 bước!');
+          }
+        });
+      });
+
+      document.getElementById('toggleAnswersTitle').textContent = `Xem lại toàn bộ ${qs.length} câu trả lời của bạn`;
+      document.getElementById('repAnswersBody').innerHTML = qs.map((qObj, qIdx) => `
+        <div class="p-3.5 rounded-xl bg-cream text-xs sm:text-sm">
+          <div class="font-medium text-slate-700">Câu ${qIdx + 1}. ${escapeHtml(qObj.q)}</div>
+          <div class="text-navy font-semibold mt-1 whitespace-pre-line">${escapeHtml(formatAnswerReadable(qObj, rec.answers[qIdx]))}</div>
+        </div>
+      `).join('');
+    }
+
+    // Export personal result to CSV (UTF-8 BOM)
+    function exportPersonalCsv(rec) {
+      const escapeCsv = (val) => `"${String(val ?? '').replace(/"/g, '""')}"`;
+      const qs = getQuestionsForGrade(rec.grade);
+      const headers = [
+        'Thời gian', 'Đối tượng', 'Giới tính',
+        'Điểm chủ động (%)', 'Mức độ',
+        ...qs.map((_, i) => `Câu ${i + 1}`)
+      ];
+      const ansCells = qs.map((qObj, qIdx) => formatAnswerReadable(qObj, rec.answers[qIdx]));
+      const row = [
+        rec.timestamp, `Học sinh Khối ${rec.grade}`, rec.gender,
+        rec.analysis.overallScore, rec.analysis.tierLabel,
+        ...ansCells
+      ];
+
+      const csv = '\uFEFF' + [headers, row].map((r) => r.map(escapeCsv).join(',')).join('\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `Khao_Sat_Huong_Nghiep_Khoi_${rec.grade}_DakGlei.csv`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('Đã tải kết quả khảo sát ra file CSV!');
+    }
+
+    // =========================================================================
+    // 7. EVENT LISTENERS & INITIALIZATION
+    // =========================================================================
+    function initStudentApp() {
+      try {
+        sheetApiUrl = resolveSheetApiUrl();
+        loadMyResult();
+          selectGrade(10);
+        applyPublicConfig();
+        switchTab('survey');
+        syncConfigFromBackend();
+
+        document.querySelectorAll('input[name="gender"]').forEach((radio) => {
+          radio.addEventListener('change', (e) => {
+            document.getElementById('genderErr').classList.add('hidden');
+            document.querySelectorAll('.gender-opt').forEach((lbl) => {
+              lbl.classList.remove('border-indigo-500', 'bg-indigo-50/75', 'ring-2', 'ring-indigo-500/15');
+              lbl.classList.add('border-slate-200', 'bg-white');
+            });
+            const activeLbl = e.target.closest('.gender-opt');
+            if (activeLbl) {
+              activeLbl.classList.remove('border-slate-200', 'bg-white');
+              activeLbl.classList.add('border-indigo-500', 'bg-indigo-50/75', 'ring-2', 'ring-indigo-500/15');
+            }
+          });
+        });
+
+        document.querySelectorAll('.nav-tab').forEach((btn) => {
+          btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+        });
+
+        document.getElementById('goToSurveyBtn').addEventListener('click', () => switchTab('survey'));
+
+        document.querySelectorAll('.grade-card').forEach((card) => {
+          card.addEventListener('click', () => selectGrade(Number(card.dataset.grade)));
+        });
+
+        document.getElementById('resetSurveyBtn').addEventListener('click', () => resetSurveyForm(false));
+
+        document.getElementById('surveyForm').addEventListener('submit', async (e) => {
+          e.preventDefault();
+
+          const genderChecked = document.querySelector('input[name="gender"]:checked');
+          if (!genderChecked) {
+            const gErr = document.getElementById('genderErr');
+            gErr.classList.remove('hidden');
+            document.getElementById('genderRadioGroup').scrollIntoView({ behavior: 'smooth', block: 'center' });
+            showToast('Bạn vui lòng chọn mục Giới tính ở phần Thông tin chung nhé!');
+            return;
+          }
+
+          const qs = getQuestionsForGrade(selectedGrade);
+          const answers = [];
+          let firstMissing = null;
+
+          qs.forEach((item, idx) => {
+            const card = document.getElementById(`sq-card-${idx}`);
+            const errEl = card.querySelector('.sq-err');
+
+            if (item.type === 'single' || item.type === 'likert') {
+              const checked = document.querySelector(`input[name="sq_${idx}"]:checked`);
+              if (!checked && item.required) {
+                card.classList.add('border-rose-300', 'ring-2', 'ring-rose-100');
+                errEl.classList.remove('hidden');
+                if (!firstMissing) firstMissing = card;
+                answers.push(null);
+              } else {
+                answers.push(checked ? Number(checked.value) : null);
+              }
+            } else if (item.type === 'multi') {
+              const checked = Array.from(document.querySelectorAll(`input[name="sq_${idx}"]:checked`)).map((c) => Number(c.value));
+              if (checked.length === 0 && item.required) {
+                card.classList.add('border-rose-300', 'ring-2', 'ring-rose-100');
+                errEl.classList.remove('hidden');
+                if (!firstMissing) firstMissing = card;
+              }
+              answers.push(checked);
+            } else if (item.type === 'matrix') {
+              const rowVals = [];
+              let missingRow = false;
+              item.rows.forEach((_, rIdx) => {
+                const checked = document.querySelector(`input[name="sq_${idx}_r_${rIdx}"]:checked`);
+                const rowEl = document.getElementById(`matrix-row-${idx}-${rIdx}`);
+                if (!checked) {
+                  missingRow = true;
+                  rowEl.classList.add('bg-rose-50/60');
+                  rowVals.push(null);
+                } else {
+                  rowEl.classList.remove('bg-rose-50/60');
+                  rowVals.push(Number(checked.value));
+                }
+              });
+              if (missingRow && item.required) {
+                card.classList.add('border-rose-300', 'ring-2', 'ring-rose-100');
+                errEl.textContent = 'Bạn vui lòng chọn 1 mức độ cho tất cả các dòng trong bảng nhé.';
+                errEl.classList.remove('hidden');
+                if (!firstMissing) firstMissing = card;
+              }
+              answers.push(rowVals);
+            } else if (item.type === 'text') {
+              const ta = document.getElementById(`sq-text-${idx}`);
+              const txt = ta ? ta.value.trim() : '';
+              if (!txt && item.required) {
+                card.classList.add('border-rose-300', 'ring-2', 'ring-rose-100');
+                errEl.classList.remove('hidden');
+                if (!firstMissing) firstMissing = card;
+              }
+              answers.push(txt);
+            }
+          });
+
+          if (firstMissing) {
+            firstMissing.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            showToast('Bạn còn câu hỏi bắt buộc chưa hoàn thành!');
+            return;
+          }
+
+          const submission = {
+            id: 'dg_' + Date.now() + '_' + Math.floor(Math.random() * 1000),
+            timestamp: new Date().toLocaleString('vi-VN'),
+            grade: selectedGrade,
+            name: 'Ẩn danh',
+            className: `Khối ${selectedGrade}`,
+            gender: genderChecked.value,
+            subjectGroup: '',
+            interests: [],
+            answers
+          };
+          submission.analysis = evaluateSubmission(submission);
+
+          saveMyResult(submission);
+          resetSurveyForm(true);
+          switchTab('analysis');
+          launchConfetti();
+          showToast('Cảm ơn bạn đã hoàn thành khảo sát! Phiếu trả lời đã được cập nhật về hệ thống quản trị.');
+
+          await sendResultToBackendAndSheet(submission);
+        });
+
+        document.getElementById('retakeSurveyBtn').addEventListener('click', () => {
+          resetSurveyForm(true);
+          switchTab('survey');
+        });
+
+        document.getElementById('printReportBtn').addEventListener('click', () => window.print());
+
+        document.getElementById('exportSingleCsvBtn').addEventListener('click', () => {
+          if (myResult) exportPersonalCsv(myResult);
+        });
+
+        document.getElementById('toggleAnswersBtn').addEventListener('click', () => {
+          const body = document.getElementById('repAnswersBody');
+          const icon = document.getElementById('toggleAnswersIcon');
+          const hidden = body.classList.toggle('hidden');
+          icon.textContent = hidden ? '▼' : '▲';
+        });
+      } catch (err) {
+        console.error('Lỗi khởi tạo trang khảo sát:', err);
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initStudentApp);
+    } else {
+      initStudentApp();
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+name = "khao-sat-dak-glei"
+main = "src/worker.js"
+compatibility_date = "2025-01-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# Sau khi tao KV Namespace tren Cloudflare Dashboard (Storage & databases -> KV),
+# ban co the dien ID vao day (neu dung Wrangler) hoac gan truc tiep trong Settings -> Bindings tren Web Dashboard:
+# [[kv_namespaces]]
+# binding = "SURVEY_KV"
+# id = "DIEN_KV_NAMESPACE_ID_CUA_BAN_VAO_DAY"

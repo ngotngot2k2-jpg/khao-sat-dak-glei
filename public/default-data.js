@@ -1,0 +1,1 @@
+window.DEFAULT_SURVEY_DATA = window.DEFAULT_SURVEY_DATA || {};
